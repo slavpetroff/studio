@@ -214,7 +214,7 @@ Each card has one photo. The list changes when a machine is sold.
 
 - Look now: dark photo of a warehouse with a black forklift; white text; orange buttons. Orange `rgb(233, 98, 0)` and `rgb(255, 133, 98)`, black, white, dark grey `rgb(54, 54, 54)`. Font: TildaSans.
 - No logo picture. The name is plain orange text: ООО ТД "АВТОКАР-НН".
-- The photos are copied: 41 files in `originals/live-site/` (on this machine only, not in git). `originals/live-site/_list.tsv` says which page each came from. A photo moves into `site/` when a look uses it. Base address on the live site: `https://static.tildacdn.com/`.
+- The photos are copied: 41 files in `originals/live-site/` (on this machine only, not in git). The 16 real machine photos are also in `site/shared/photos/live/` for the looks; the other 25 are stock pictures of the old site and are not used. `originals/live-site/_list.tsv` says which page each came from. A photo moves into `site/` when a look uses it. Base address on the live site: `https://static.tildacdn.com/`.
 
 | File on the live site | Where it is used |
 |---|---|
@@ -238,17 +238,17 @@ Each card has one photo. The list changes when a machine is sold.
 
 The client logos of the home page are copied too (`image_106`, `image_112`, `image_124`, `image_125` and others in the list file).
 
-## 8. Not decided yet
+## 8. Decided on 2026-12-28, and still open
 
-- The references for the looks: the owner sends them.
-- The languages of the new site.
-- Which pages the first round shows.
-- Which photos to keep.
-- The domain and the hosting of the new site; who gets the form messages.
+- References: four, in `designs.md`. One look for each.
+- Languages: Russian and English. The words of both: `words.md`.
+- The first round shows two pages in each look: the home page and the rent page.
+- Pictures: the large ones are generated and temporary; the real photos go in the machine cards and the galleries.
+- Still open: the domain and the hosting of the new site; who gets the form messages.
 
 ## 9. What the live site says in two ways (ask the client)
 
-1. Settled on 2026-12-28: the rent price is 2 500 руб./день. Still open: is 2 000 руб./час (minimum 4 hours) also true?
+1. Settled on 2026-12-28: both rent prices are true: 2 000 руб./час (minimum 4 hours) and 2 500 руб./день (6 months or more).
 2. Settled on 2026-12-28: the name is the company, ООО ТД «АВТОКАР-НН». The footer shows it. The policy pages of the new site must name the same company.
 3. Machine «H50T-01»: the card gives no make.
 4. Three used HYSTER cards of 2011 look the same; two have no weight or load.

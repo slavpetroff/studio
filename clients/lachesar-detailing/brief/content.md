@@ -31,7 +31,24 @@ No count (cars done, years, reviews) is shown: none was given.
 
 ## 5. The photos
 
-No photo from the client yet. The looks use generated pictures of cars and of detailing work. Each generated picture is listed here with its file name when it is made, and is replaced when the client gives his own.
+No photo from the client yet. Every picture on the site is generated and temporary. Each is replaced when the client gives his own.
+
+| File | What it shows | Used in |
+|---|---|---|
+| `site/shared/photos/gen/svc-wash.webp` | a hand wash with foam | every look, the wash service |
+| `site/shared/photos/gen/svc-interior.webp` | a seat wiped with a cloth | every look, the interior service |
+| `site/shared/photos/gen/svc-polish.webp` | a polisher on a bonnet | every look, the polishing service |
+| `site/shared/photos/gen/svc-ceramic.webp` | water beads on a coated bonnet | every look, the ceramic service |
+| `site/shared/photos/gen/svc-ppf.webp` | clear film laid on a wing | every look, the film service |
+| `site/shared/photos/gen/svc-tint.webp` | tint film fitted on a window | every look, the tinting service |
+| `site/shared/photos/gen/about-studio.webp` | a studio with a dark car and a detailer seen from behind | every look, who we are or how a visit goes |
+| `site/1-noir/img/hero.webp`, `band.webp` | a black car in low light | look 1 |
+| `site/2-garage/img/car.webp`, `wide.webp` | a black saloon cut out; a teal coupe in daylight | look 2 |
+| `site/3-exhibit/img/car.webp`, `detail.webp` | a blue classic saloon on a pale floor; a hand wiping a blue bonnet | look 3 |
+
+Added with the rebuild from the references: look 1 `studio-tall`, `closing`, `handover`; look 2 `about-polish`, `about-handover`; look 3 `hero` (the blue saloon with its doors open), `hand`, `owner`, `wet`. All in `site/<look>/img/`.
+
+The prompts are kept in `originals/<look>/prompts.json` (not in git).
 
 ## 6. The positioning
 
@@ -136,3 +153,83 @@ Heading: «Как минава едно посещение.» / «How a visit go
 | Hours | Работно време: предстои | Working hours: to be added |
 | Footer | © Lachesar Detailing, Перник | © Lachesar Detailing, Pernik |
 | Picture note | Снимките са временни и генерирани. | The pictures are temporary and generated. |
+
+## 10. Sample content for sections the references show
+
+The references show sections the client has no content for yet. The section and its layout stay. Its content is a sample from us and the page says so. The client replaces it or the section goes, by his word. No price is shown: the price line stays «по запитване».
+
+Sample mark, shown once in each such section: «Примерно съдържание» / «Sample content».
+
+### Numbers (taken from the positioning, not invented)
+
+| Number | BG | EN |
+|---|---|---|
+| 6 | услуги | services |
+| 4 | стъпки до предаване | steps to handover |
+| 1 | кола наведнъж | car at a time |
+| 100% | работа на ръка | work by hand |
+
+### Three packages (no prices)
+
+Heading: «Избери ниво на грижа.» / «Choose your level of care.» Price line: «Цена: по запитване» / «Price: on request». Button: «Запази» / «Book».
+
+| # | BG name | EN name | BG line | EN line | BG includes | EN includes |
+|---|---|---|---|---|---|---|
+| 1 | Основен | Essential | Чиста кола отвън и отвътре. | A clean car outside and inside. | Външно измиване и деконтаминация; джанти и арки; вътрешно почистване; стъкла | Exterior wash and decontamination; wheels and arches; interior detailing; glass |
+| 2 | Блясък | Gloss | Основен и полиран лак. | Essential and polished paint. | Всичко от Основен; оглед на лака; едностъпково или двустъпково полиране; защитен слой | Everything in Essential; paint inspection; one- or two-stage polishing; a protective layer |
+| 3 | Защита | Protection | Блясък и дълга защита. | Gloss and long protection. | Всичко от Блясък; керамично покритие; защитно фолио по избор; съвети за поддръжка | Everything in Gloss; ceramic coating; protection film on request; care advice |
+
+### Before and after (three cases)
+
+Heading: «Виж разликата на светло.» / «See the difference in the light.» Labels: «Преди» / «Before», «След» / «After».
+
+| # | BG | EN |
+|---|---|---|
+| 1 | Тъмен лак с холограми — полиране | Dark paint with swirls — polishing |
+| 2 | Нова кола — керамично покритие | A new car — ceramic coating |
+| 3 | Преден капак — защитно фолио | A bonnet — protection film |
+
+### Reviews (samples, marked)
+
+| # | BG | EN | Signed |
+|---|---|---|---|
+| 1 | „Показаха ми лака преди и след. Никой друг не го беше правил.“ | "They showed me the paint before and after. Nobody else had done that." | Примерен клиент · седан / Sample client · saloon |
+| 2 | „Казаха ми какво може и какво не може да се оправи. Точно така стана.“ | "They told me what can and what cannot be fixed. It went exactly so." | Примерен клиент · джип / Sample client · SUV |
+| 3 | „Колата изглежда по-добре, отколкото когато я купих.“ | "The car looks better than the day I bought it." | Примерен клиент · купе / Sample client · coupe |
+
+Heading where the reference has one: «Какво казват хората.» / «What people say.»
+
+### Notes (three, to be written)
+
+Heading: «Бележки от студиото.» / «Notes from the studio.» Under each: «Статията предстои» / «The article is to come».
+
+| # | BG | EN | Label |
+|---|---|---|---|
+| 1 | Какво пази керамичното покритие и какво не | What a ceramic coating protects and what it does not | Покрития / Coatings |
+| 2 | Кога една кола има нужда от полиране | When a car needs polishing | Лак / Paint |
+| 3 | Как да миеш колата между две посещения | How to wash the car between two visits | Поддръжка / Care |
+
+### Short booking row (where the reference has a one-line form)
+
+| Part | BG | EN |
+|---|---|---|
+| Heading | Остави телефон. Ще ти се обадим. | Leave your phone. We will call you. |
+| Field | Телефон | Phone |
+| Button | Запази час | Book a visit |
+
+### Small lines
+
+| Where | BG | EN |
+|---|---|---|
+| Closing band | Твоята кола. Нашето студио. Един час за оглед. | Your car. Our studio. One visit to inspect. |
+| Welcome line | Добре дошъл в Lachesar Detailing! | Welcome to Lachesar Detailing! |
+| Result heading | Колата ти може да изглежда така. | Your car can look like this. |
+| Result label | Виж резултата | See the result |
+| Card on the first screen | Върни блясъка. Пази го. | Bring the gloss back. Keep it. |
+| Why us heading | Детайлът не е екстра. Той е стандартът ни. | Detail is not an extra. It is our standard. |
+| Why us line | Грижа за най-малките детайли. | Care for the smallest details. |
+| Closing heading | Готов ли си да се погрижим за колата ти? | Ready for us to care for your car? |
+| Footer line | Детайлинг студио в Перник. Почистване, полиране и защита на лака. | A detailing studio in Pernik. Cleaning, polishing and paint protection. |
+| Social | Instagram: предстои · Facebook: предстои | Instagram: to be added · Facebook: to be added |
+| Full list link | Всички услуги | All services |
+| More | Виж повече | See more |

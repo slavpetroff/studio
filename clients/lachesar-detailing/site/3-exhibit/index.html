@@ -8,236 +8,356 @@
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@300;400&display=swap&subset=cyrillic,latin" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@300;400&display=swap&subset=cyrillic,latin" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="mark" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="3.2"/><circle class="dot" cx="12" cy="12" r="2.7"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 20v-7h2.4M13 13v-2.4c0-1.3.8-2.1 2.1-2.1h.9M10.2 13H13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 4h3l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4.5 6.2A2 2 0 0 1 6.5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s6.5-5.8 6.5-10.5a6.5 6.5 0 0 0-13 0C5.5 15.2 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
 <header class="bar">
-  <a class="brand" href="index.html" aria-label="Lachesar Detailing"><span class="mark" aria-hidden="true"></span>LACHESAR</a>
+  <a class="brand" href="index.html" aria-label="Lachesar Detailing"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>LACHESAR</a>
   <p class="bar-phone mono" data-en="Phone: to be added">Телефон: предстои</p>
   <nav class="nav" id="menu" aria-label="Меню" data-en-label="Menu">
     <ul>
       <li><a href="index.html" aria-current="page" data-en="Home">Начало</a></li>
       <li><a href="services.html" data-en="Services">Услуги</a></li>
-      <li><a href="index.html#contact" data-en="Contact">Контакт</a></li>
+      <li><a href="#contact" data-en="Contact">Контакт</a></li>
     </ul>
   </nav>
-  <a class="pill pill-black" href="index.html#contact" data-en="Book a visit">Запази час</a>
   <button class="lang" type="button" data-lang-toggle>EN</button>
+  <a class="pill-black" href="#contact" data-en="Book a visit">Запази час</a>
   <button class="menu-btn" type="button" data-menu-toggle aria-controls="menu" aria-label="Меню" data-en-label="Menu"><span></span><span></span></button>
 </header>
 
 <main>
 
+  <!-- First screen -->
   <section class="hero">
-    <p class="hero-label mono" data-en="Detailing studio · Pernik">Детайлинг студио · Перник</p>
+    <p class="hero-label mono" data-en="<span>Detailing studio</span><span>Pernik</span>"><span>Детайлинг студио</span><span>Перник</span></p>
+    <span class="hero-arrow diag" aria-hidden="true"></span>
     <div class="hero-copy">
-      <h1 data-en='<span class="g">Your car,</span> like new again.'><span class="g">Колата ти,</span> отново като нова.</h1>
+      <h1 data-en="Your car,<br>like new again.">Колата ти,<br>отново като нова.</h1>
       <p class="mono" data-en="Cleaning, polishing and paint protection. We work by hand, one car at a time.">Почистване, полиране и защита на лака. Работим на ръка, кола по кола.</p>
     </div>
     <div class="hero-stage">
-      <img src="img/car.webp" width="1536" height="1024" alt="Кола на светъл под" data-en-alt="A car on a pale floor" fetchpriority="high">
+      <img class="hero-car" src="img/hero.webp" width="1536" height="1024" alt="Синя кола с отворени врати на светъл под" data-en-alt="A blue car with open doors on a pale floor" fetchpriority="high">
       <div class="hero-card">
-        <p class="mono" data-en="Detailing studio · Pernik">Детайлинг студио · Перник</p>
-        <a class="pill pill-white arrow" href="#contact" data-en="Book a visit">Запази час</a>
+        <p data-en="Bring the gloss back.<br>Keep it.">Върни блясъка.<br>Пази го.</p>
+        <a class="go" href="services.html" data-en="See the services">Виж услугите</a>
       </div>
-      <a class="hero-more mono arrow" href="services.html" data-en="See the services">Виж услугите</a>
+      <p class="hero-note mono" data-en="(Pernik)">(Перник)</p>
     </div>
   </section>
 
-  <div class="ruler on-pale" aria-hidden="true"></div>
-
-  <section class="who">
-    <div class="who-top">
-      <div class="who-text reveal">
-        <h2 data-en='<span class="g">We work slowly</span> and with care.'><span class="g">Работим бавно</span> и внимателно.</h2>
-        <p data-en="Before we touch the car, we inspect it. We tell you what we will do and what cannot be fixed. Then we work in order: wash, correction, protection.">Преди да докоснем колата, я оглеждаме. Казваме ти какво ще направим и какво не може да се оправи. После работим по ред: измиване, корекция, защита.</p>
+  <!-- Experience -->
+  <section class="sec exp">
+    <div class="ruler" aria-hidden="true"></div>
+    <div class="exp-grid">
+      <div class="exp-head reveal">
+        <p class="label mono"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span data-en="Detailing studio · Pernik">Детайлинг студио · Перник</span></p>
+        <h2 data-en='<span class="g">We work slowly</span><br>and with care.'><span class="g">Работим бавно</span><br>и внимателно.</h2>
       </div>
-      <figure class="who-photo reveal">
-        <img src="img/detail.webp" width="1536" height="1024" loading="lazy" alt="Детайлинг на кола отблизо" data-en-alt="Car detailing, close up">
-        <figcaption class="chip mono" data-en="Lachesar Detailing · Pernik">Lachesar Detailing · Перник</figcaption>
+      <figure class="exp-photo reveal">
+        <img src="../shared/photos/gen/svc-polish.webp" width="1536" height="1024" loading="lazy" alt="Полиране на преден капак" data-en-alt="Polishing a bonnet">
+      </figure>
+      <div class="exp-side reveal" data-cycle>
+        <div class="exp-ctrl">
+          <div class="rbs">
+            <button class="rb prev" type="button" data-prev aria-label="Назад" data-en-label="Back"></button>
+            <button class="rb next" type="button" data-next aria-label="Напред" data-en-label="Next"></button>
+          </div>
+          <p class="mono" data-count aria-hidden="true">/01</p>
+        </div>
+        <div class="fact-card">
+          <div class="fact-icon"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg></div>
+          <p class="mono">Lachesar Detailing</p>
+          <ol class="facts swap" data-set aria-live="polite">
+            <li class="is-on" data-en="Inspection before work">Оглед преди работа</li>
+            <li data-en="Work by hand">Работа на ръка</li>
+            <li data-en="A clear quote before we start">Ясна оферта преди старт</li>
+            <li data-en="Care advice at handover">Съвети за поддръжка при предаване</li>
+          </ol>
+        </div>
+      </div>
+      <figure class="exp-tall reveal">
+        <img src="img/detail.webp" width="1536" height="1024" loading="lazy" alt="Ръка с кърпа върху син преден капак" data-en-alt="A hand with a cloth on a blue bonnet">
+        <p class="exp-tag tag mono" data-en="Work by hand">Работа на ръка</p>
+        <figcaption class="exp-over">
+          <p data-en="Before we touch the car, we inspect it.">Преди да докоснем колата, я оглеждаме.</p>
+          <a class="go" href="#contact" data-en="Book a visit">Запази час</a>
+        </figcaption>
       </figure>
     </div>
-    <ol class="facts reveal">
-      <li><p class="mono" aria-hidden="true">01</p><p data-en="Inspection before work">Оглед преди работа</p></li>
-      <li><p class="mono" aria-hidden="true">02</p><p data-en="Work by hand">Работа на ръка</p></li>
-      <li><p class="mono" aria-hidden="true">03</p><p data-en="A clear quote before we start">Ясна оферта преди старт</p></li>
-      <li><p class="mono" aria-hidden="true">04</p><p data-en="Care advice at handover">Съвети за поддръжка при предаване</p></li>
-    </ol>
   </section>
 
-  <section class="services">
-    <div class="services-head reveal">
-      <h2 data-en='<span class="g">Six services,</span> one standard of care.'><span class="g">Шест услуги,</span> една грижа.</h2>
-      <p class="mono" aria-hidden="true">01 — 06</p>
-    </div>
-    <ol class="rail reveal">
-      <li class="card">
-        <div class="card-photo">
-          <img src="../shared/photos/gen/svc-wash.webp" width="1536" height="1024" loading="lazy" alt="Външно измиване и деконтаминация" data-en-alt="Exterior wash and decontamination">
-          <p class="chip mono" data-en="Price: on request">Цена: по запитване</p>
-        </div>
-        <h3 data-en="Exterior wash and decontamination">Външно измиване и деконтаминация</h3>
-        <p class="card-line" data-en="A clean base before any other work.">Чиста основа преди всяка друга работа.</p>
-        <div class="card-foot">
-          <span class="num mono">01</span>
-          <a class="card-go arrow" href="services.html#s01" aria-label="Външно измиване и деконтаминация" data-en-label="Exterior wash and decontamination"></a>
-        </div>
-      </li>
-      <li class="card">
-        <div class="card-photo">
-          <img src="../shared/photos/gen/svc-interior.webp" width="1536" height="1024" loading="lazy" alt="Вътрешно почистване" data-en-alt="Interior detailing">
-          <p class="chip mono" data-en="Price: on request">Цена: по запитване</p>
-        </div>
-        <h3 data-en="Interior detailing">Вътрешно почистване</h3>
-        <p class="card-line" data-en="The cabin, cleaned down to the seams.">Салонът, почистен до шевовете.</p>
-        <div class="card-foot">
-          <span class="num mono">02</span>
-          <a class="card-go arrow" href="services.html#s02" aria-label="Вътрешно почистване" data-en-label="Interior detailing"></a>
-        </div>
-      </li>
-      <li class="card">
-        <div class="card-photo">
-          <img src="../shared/photos/gen/svc-polish.webp" width="1536" height="1024" loading="lazy" alt="Полиране и корекция на лака" data-en-alt="Polishing and paint correction">
-          <p class="chip mono" data-en="Price: on request">Цена: по запитване</p>
-        </div>
-        <h3 data-en="Polishing and paint correction">Полиране и корекция на лака</h3>
-        <p class="card-line" data-en="It removes swirls and light scratches.">Маха холограмите и леките драскотини.</p>
-        <div class="card-foot">
-          <span class="num mono">03</span>
-          <a class="card-go arrow" href="services.html#s03" aria-label="Полиране и корекция на лака" data-en-label="Polishing and paint correction"></a>
-        </div>
-      </li>
-      <li class="card">
-        <div class="card-photo">
-          <img src="../shared/photos/gen/svc-ceramic.webp" width="1536" height="1024" loading="lazy" alt="Керамично покритие" data-en-alt="Ceramic coating">
-          <p class="chip mono" data-en="Price: on request">Цена: по запитване</p>
-        </div>
-        <h3 data-en="Ceramic coating">Керамично покритие</h3>
-        <p class="card-line" data-en="Long protection and deep gloss.">Дълга защита и дълбок блясък.</p>
-        <div class="card-foot">
-          <span class="num mono">04</span>
-          <a class="card-go arrow" href="services.html#s04" aria-label="Керамично покритие" data-en-label="Ceramic coating"></a>
-        </div>
-      </li>
-      <li class="card">
-        <div class="card-photo">
-          <img src="../shared/photos/gen/svc-ppf.webp" width="1536" height="1024" loading="lazy" alt="Защитно фолио (PPF)" data-en-alt="Paint protection film (PPF)">
-          <p class="chip mono" data-en="Price: on request">Цена: по запитване</p>
-        </div>
-        <h3 data-en="Paint protection film (PPF)">Защитно фолио (PPF)</h3>
-        <p class="card-line" data-en="Clear film where the stones hit.">Прозрачно фолио там, където удрят камъчета.</p>
-        <div class="card-foot">
-          <span class="num mono">05</span>
-          <a class="card-go arrow" href="services.html#s05" aria-label="Защитно фолио (PPF)" data-en-label="Paint protection film (PPF)"></a>
-        </div>
-      </li>
-      <li class="card">
-        <div class="card-photo">
-          <img src="../shared/photos/gen/svc-tint.webp" width="1536" height="1024" loading="lazy" alt="Затъмняване на стъкла" data-en-alt="Window tinting">
-          <p class="chip mono" data-en="Price: on request">Цена: по запитване</p>
-        </div>
-        <h3 data-en="Window tinting">Затъмняване на стъкла</h3>
-        <p class="card-line" data-en="Less heat and more privacy in the car.">По-малко жега и повече спокойствие в колата.</p>
-        <div class="card-foot">
-          <span class="num mono">06</span>
-          <a class="card-go arrow" href="services.html#s06" aria-label="Затъмняване на стъкла" data-en-label="Window tinting"></a>
-        </div>
-      </li>
-    </ol>
-  </section>
-
-  <div class="band-wrap">
-    <section class="band">
-      <div class="band-top">
-        <h2 class="reveal" data-en='<span class="g">How a visit</span> goes.'><span class="g">Как минава</span> едно посещение.</h2>
-        <figure class="band-photo reveal">
-          <img src="../shared/photos/gen/about-studio.webp" width="1536" height="1024" loading="lazy" alt="Студиото отвътре" data-en-alt="Inside the studio">
-        </figure>
-      </div>
-      <ol class="steps reveal">
-        <li>
-          <p class="mono" aria-hidden="true">01</p>
-          <h3 data-en="Request">Запитване</h3>
-          <p data-en="You tell us the car and what you want.">Пишеш ни каква е колата и какво искаш.</p>
+  <!-- Services -->
+  <section class="sec svcs">
+    <div class="ruler" aria-hidden="true"></div>
+    <div class="svcs-grid">
+      <h2 class="reveal" data-en="Six services,<br>one standard of care.">Шест услуги,<br>една грижа.</h2>
+      <p class="svcs-label label mono"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span data-en="Services">Услуги</span></p>
+      <p class="svcs-text mono" data-en="Cleaning, polishing and paint protection. We work by hand, one car at a time.">Почистване, полиране и защита на лака. Работим на ръка, кола по кола.</p>
+      <ol class="rail reveal" id="rail">
+        <li class="card">
+          <div class="shot">
+            <img src="../shared/photos/gen/svc-wash.webp" width="1536" height="1024" loading="lazy" alt="Ръчно измиване с пяна" data-en-alt="A hand wash with foam">
+            <a class="shot-go" href="services.html#s01" aria-label="Външно измиване и деконтаминация" data-en-label="Exterior wash and decontamination"><span class="diag"></span></a>
+          </div>
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <div class="card-foot">
+            <h3 data-en="Exterior wash and decontamination">Външно измиване и деконтаминация</h3>
+            <span class="num" aria-hidden="true">01</span>
+          </div>
         </li>
-        <li>
-          <p class="mono" aria-hidden="true">02</p>
-          <h3 data-en="Inspection">Оглед</h3>
-          <p data-en="We look at the paint and the cabin on site and give a quote.">Гледаме лака и салона на място и даваме оферта.</p>
+        <li class="card">
+          <div class="shot">
+            <img src="../shared/photos/gen/svc-interior.webp" width="1536" height="1024" loading="lazy" alt="Седалка, почистена с кърпа" data-en-alt="A seat wiped with a cloth">
+            <a class="shot-go" href="services.html#s02" aria-label="Вътрешно почистване" data-en-label="Interior detailing"><span class="diag"></span></a>
+          </div>
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <div class="card-foot">
+            <h3 data-en="Interior detailing">Вътрешно почистване</h3>
+            <span class="num" aria-hidden="true">02</span>
+          </div>
         </li>
-        <li>
-          <p class="mono" aria-hidden="true">03</p>
-          <h3 data-en="Work">Работа</h3>
-          <p data-en="We do the agreed work. If we find something, we call you before we go on.">Работим по договореното. Ако открием нещо, ти се обаждаме, преди да продължим.</p>
+        <li class="card">
+          <div class="shot">
+            <img src="../shared/photos/gen/svc-polish.webp" width="1536" height="1024" loading="lazy" alt="Полираща машина върху преден капак" data-en-alt="A polisher on a bonnet">
+            <a class="shot-go" href="services.html#s03" aria-label="Полиране и корекция на лака" data-en-label="Polishing and paint correction"><span class="diag"></span></a>
+          </div>
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <div class="card-foot">
+            <h3 data-en="Polishing and paint correction">Полиране и корекция на лака</h3>
+            <span class="num" aria-hidden="true">03</span>
+          </div>
         </li>
-        <li>
-          <p class="mono" aria-hidden="true">04</p>
-          <h3 data-en="Handover">Предаване</h3>
-          <p data-en="We show you the result and how to keep it.">Показваме ти резултата и как да го пазиш.</p>
+        <li class="card">
+          <div class="shot">
+            <img src="../shared/photos/gen/svc-ceramic.webp" width="1536" height="1024" loading="lazy" alt="Водни капки върху покрит преден капак" data-en-alt="Water beads on a coated bonnet">
+            <a class="shot-go" href="services.html#s04" aria-label="Керамично покритие" data-en-label="Ceramic coating"><span class="diag"></span></a>
+          </div>
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <div class="card-foot">
+            <h3 data-en="Ceramic coating">Керамично покритие</h3>
+            <span class="num" aria-hidden="true">04</span>
+          </div>
+        </li>
+        <li class="card">
+          <div class="shot">
+            <img src="../shared/photos/gen/svc-ppf.webp" width="1536" height="1024" loading="lazy" alt="Прозрачно фолио върху калник" data-en-alt="Clear film laid on a wing">
+            <a class="shot-go" href="services.html#s05" aria-label="Защитно фолио (PPF)" data-en-label="Paint protection film (PPF)"><span class="diag"></span></a>
+          </div>
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <div class="card-foot">
+            <h3 data-en="Paint protection film (PPF)">Защитно фолио (PPF)</h3>
+            <span class="num" aria-hidden="true">05</span>
+          </div>
+        </li>
+        <li class="card">
+          <div class="shot">
+            <img src="../shared/photos/gen/svc-tint.webp" width="1536" height="1024" loading="lazy" alt="Фолио за затъмняване върху стъкло" data-en-alt="Tint film fitted on a window">
+            <a class="shot-go" href="services.html#s06" aria-label="Затъмняване на стъкла" data-en-label="Window tinting"><span class="diag"></span></a>
+          </div>
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <div class="card-foot">
+            <h3 data-en="Window tinting">Затъмняване на стъкла</h3>
+            <span class="num" aria-hidden="true">06</span>
+          </div>
         </li>
       </ol>
-    </section>
-  </div>
-
-  <section class="contact" id="contact">
-    <div class="contact-text reveal">
-      <h2 data-en='<span class="g">Book</span> an inspection.'><span class="g">Запази час</span> за оглед.</h2>
-      <p data-en="Leave your name and phone. We will call you to set a day.">Остави име и телефон. Ще ти се обадим, за да уговорим ден.</p>
-      <ul class="contact-lines mono">
-        <li data-en="Phone: to be added">Телефон: предстои</li>
-        <li data-en="Address: Pernik, the exact address to be added">Адрес: Перник, точният адрес предстои</li>
-        <li data-en="Working hours: to be added">Работно време: предстои</li>
-      </ul>
+      <div class="svcs-ctrl">
+        <a class="mono" href="services.html" data-en="All services">Всички услуги</a>
+        <div class="rbs">
+          <button class="rb prev" type="button" data-rail-prev aria-controls="rail" aria-label="Назад" data-en-label="Back"></button>
+          <button class="rb next" type="button" data-rail-next aria-controls="rail" aria-label="Напред" data-en-label="Next"></button>
+        </div>
+      </div>
     </div>
-    <form class="form reveal" data-demo>
-      <div class="field">
-        <label class="mono" for="f-name" data-en="Name">Име</label>
-        <input id="f-name" name="name" type="text" autocomplete="name">
+  </section>
+
+  <!-- Why us -->
+  <section class="sec why">
+    <div class="ruler" aria-hidden="true"></div>
+    <div class="why-head reveal">
+      <h2 data-en="Detail is not an extra.<br>It is our standard.">Детайлът не е екстра.<br>Той е стандартът ни.</h2>
+      <p class="label mono"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span data-en="Sample content">Примерно съдържание</span></p>
+    </div>
+    <figure class="why-photo reveal">
+      <img src="img/hand.webp" width="1536" height="1024" loading="lazy" alt="Ръка в ръкавица с апликатор върху син лак" data-en-alt="A gloved hand with an applicator on blue paint">
+      <figcaption data-en="6 services">6 услуги</figcaption>
+    </figure>
+    <div class="why-low">
+      <div class="why-card reveal">
+        <div class="why-card-top">
+          <div>
+            <p class="why-num">100%</p>
+            <p class="mono" data-en="work by hand">работа на ръка</p>
+          </div>
+          <img class="why-mini" src="../shared/photos/gen/about-studio.webp" width="1536" height="1024" loading="lazy" alt="Студиото отвътре" data-en-alt="Inside the studio">
+        </div>
+        <div class="bars" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i></div>
+        <p class="label mono"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span data-en="one car at a time">кола по кола</span></p>
       </div>
-      <div class="field">
-        <label class="mono" for="f-phone" data-en="Phone">Телефон</label>
-        <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+      <div class="why-line reveal">
+        <p data-en="Care for the smallest details.">Грижа за най-малките детайли.</p>
+        <span class="diag" aria-hidden="true"></span>
       </div>
-      <div class="field">
-        <label class="mono" for="f-car" data-en="Car (make and model)">Кола (марка и модел)</label>
-        <input id="f-car" name="car" type="text">
+    </div>
+  </section>
+
+  <!-- Review -->
+  <section class="review" data-cycle>
+    <div class="review-text">
+      <ol class="quotes swap" data-set aria-live="polite">
+        <li class="is-on"><blockquote data-en='<span class="g">“They showed me the paint before and after.</span> Nobody else had done that.”'><span class="g">„Показаха ми лака преди и след.</span> Никой друг не го беше правил.“</blockquote></li>
+        <li><blockquote data-en='<span class="g">“They told me what can and what cannot be fixed.</span> It went exactly so.”'><span class="g">„Казаха ми какво може и какво не може да се оправи.</span> Точно така стана.“</blockquote></li>
+        <li><blockquote data-en='<span class="g">“The car looks better</span> than the day I bought it.”'><span class="g">„Колата изглежда по-добре,</span> отколкото когато я купих.“</blockquote></li>
+      </ol>
+      <ul class="review-tags mono">
+        <li data-en="Inspection before work">Оглед преди работа</li>
+        <li data-en="Work by hand">Работа на ръка</li>
+        <li data-en="A clear quote before we start">Ясна оферта преди старт</li>
+      </ul>
+      <div class="review-low">
+        <figure class="clip">
+          <img src="../shared/photos/gen/about-studio.webp" width="1536" height="1024" loading="lazy" alt="Детайлър до кола в студиото" data-en-alt="A detailer beside a car in the studio">
+        </figure>
+        <div class="review-side">
+          <p class="mono" data-en="Sample content">Примерно съдържание</p>
+          <div class="rbs">
+            <button class="rb prev" type="button" data-prev aria-label="Назад" data-en-label="Back"></button>
+            <button class="rb next" type="button" data-next aria-label="Напред" data-en-label="Next"></button>
+          </div>
+        </div>
       </div>
-      <div class="field">
-        <label class="mono" for="f-service" data-en="Service">Услуга</label>
-        <select id="f-service" name="service">
-          <option value="s01" data-en="Exterior wash and decontamination">Външно измиване и деконтаминация</option>
-          <option value="s02" data-en="Interior detailing">Вътрешно почистване</option>
-          <option value="s03" data-en="Polishing and paint correction">Полиране и корекция на лака</option>
-          <option value="s04" data-en="Ceramic coating">Керамично покритие</option>
-          <option value="s05" data-en="Paint protection film (PPF)">Защитно фолио (PPF)</option>
-          <option value="s06" data-en="Window tinting">Затъмняване на стъкла</option>
-        </select>
+    </div>
+    <figure class="review-photo">
+      <img src="img/owner.webp" width="1536" height="1024" loading="lazy" alt="Собственик до синя кола, с гръб" data-en-alt="An owner beside a blue car, seen from behind">
+      <figcaption>
+        <p class="review-name" data-en="Sample client">Примерен клиент</p>
+        <ul class="swap" data-set>
+          <li class="is-on"><span class="tag mono" data-en="saloon">седан</span></li>
+          <li><span class="tag mono" data-en="SUV">джип</span></li>
+          <li><span class="tag mono" data-en="coupe">купе</span></li>
+        </ul>
+      </figcaption>
+    </figure>
+  </section>
+
+  <!-- Process -->
+  <section class="process" data-cycle>
+    <div class="process-head reveal">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      <h2 data-en="<span>How</span><span>a visit</span><span>goes.</span>"><span>Как минава</span><span>едно</span><span>посещение.</span></h2>
+    </div>
+    <div class="process-side reveal">
+      <div class="dots" aria-hidden="true"><i class="d1"></i><i class="d2"></i><i class="d3"></i><i class="d4"></i><i class="e1"></i><i class="e2"></i><i class="e3"></i><i class="e4"></i><i class="e5"></i></div>
+      <ol class="steps" data-set>
+        <li class="is-on">
+          <button class="tag" type="button" data-pick data-en="Request">Запитване</button>
+          <p class="mono" data-en="You tell us the car and what you want.">Пишеш ни каква е колата и какво искаш.</p>
+        </li>
+        <li>
+          <button class="tag" type="button" data-pick data-en="Inspection">Оглед</button>
+          <p class="mono" data-en="We look at the paint and the cabin on site and give a quote.">Гледаме лака и салона на място и даваме оферта.</p>
+        </li>
+        <li>
+          <button class="tag" type="button" data-pick data-en="Work">Работа</button>
+          <p class="mono" data-en="We do the agreed work. If we find something, we call you before we go on.">Работим по договореното. Ако открием нещо, ти се обаждаме, преди да продължим.</p>
+        </li>
+        <li>
+          <button class="tag" type="button" data-pick data-en="Handover">Предаване</button>
+          <p class="mono" data-en="We show you the result and how to keep it.">Показваме ти резултата и как да го пазиш.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Closing band -->
+  <section class="cta" id="contact">
+    <img class="cta-photo" src="img/wet.webp" width="1536" height="1024" loading="lazy" alt="Мокра синя кола отблизо" data-en-alt="A wet blue car, close up">
+    <p class="cta-word" aria-hidden="true" data-en="BOOK">ЗАПАЗИ</p>
+    <div class="cta-card">
+      <div>
+        <h2 data-en="Leave your phone.<br>We will call you.">Остави телефон.<br>Ще ти се обадим.</h2>
+        <p class="mono" data-en="Your car. Our studio. One visit to inspect.">Твоята кола. Нашето студио. Един час за оглед.</p>
       </div>
-      <div class="field wide">
-        <label class="mono" for="f-message" data-en="Message">Съобщение</label>
-        <textarea id="f-message" name="message" rows="3"></textarea>
-      </div>
-      <div class="form-end">
-        <button class="pill pill-blue arrow" type="submit" data-en="Send the request">Изпрати запитване</button>
+      <form data-demo>
+        <div class="field">
+          <label class="vh" for="f-phone" data-en="Phone">Телефон</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="Телефон" data-en-ph="Phone">
+          <button class="go" type="submit" data-en="Book a visit">Запази час</button>
+        </div>
         <p class="form-note mono" data-en="This form does not send anything yet. This is a demo.">Формата още не изпраща нищо. Това е демо.</p>
-        <p class="form-said mono" data-demo-note hidden tabindex="-1" role="status" data-en="This form does not send anything yet. This is a demo.">Формата още не изпраща нищо. Това е демо.</p>
-      </div>
-    </form>
+        <p class="form-note form-said mono" data-demo-note hidden tabindex="-1" role="status" data-en="This form does not send anything yet. This is a demo.">Формата още не изпраща нищо. Това е демо.</p>
+      </form>
+    </div>
   </section>
 
 </main>
 
 <footer class="foot">
-  <div class="ruler on-pale" aria-hidden="true"></div>
-  <div class="foot-in mono">
+  <div class="ruler" aria-hidden="true"></div>
+  <div class="foot-top">
+    <div>
+      <a class="brand" href="index.html" aria-label="Lachesar Detailing"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>LACHESAR</a>
+      <p class="foot-line mono" data-en="A detailing studio in Pernik. Cleaning, polishing and paint protection.">Детайлинг студио в Перник. Почистване, полиране и защита на лака.</p>
+    </div>
+    <div class="social">
+      <ul aria-hidden="true">
+        <li><svg><use href="#i-facebook"/></svg></li>
+        <li><svg><use href="#i-instagram"/></svg></li>
+        <li><svg><use href="#i-phone"/></svg></li>
+        <li><svg><use href="#i-pin"/></svg></li>
+      </ul>
+      <p class="mono" data-en="Instagram: to be added · Facebook: to be added">Instagram: предстои · Facebook: предстои</p>
+    </div>
+  </div>
+  <div class="foot-table">
+    <div class="foot-cell foot-mark"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg></div>
+    <div class="foot-cell">
+      <div class="foot-contact">
+        <p data-en="Phone: to be added">Телефон: предстои</p>
+        <div class="faces" aria-hidden="true">
+          <img src="../shared/photos/gen/svc-wash.webp" width="1536" height="1024" loading="lazy" alt="">
+          <img src="../shared/photos/gen/svc-interior.webp" width="1536" height="1024" loading="lazy" alt="">
+          <img src="../shared/photos/gen/svc-ceramic.webp" width="1536" height="1024" loading="lazy" alt="">
+        </div>
+      </div>
+      <p class="foot-h" data-en="Menu">Меню</p>
+      <ul class="foot-links mono">
+        <li><a href="index.html" data-en="Home">Начало</a></li>
+        <li><a href="#contact" data-en="Book a visit">Запази час</a></li>
+        <li><a href="services.html" data-en="Services">Услуги</a></li>
+        <li><a href="#contact" data-en="Contact">Контакт</a></li>
+      </ul>
+    </div>
+    <div class="foot-cell foot-info">
+      <div>
+        <p class="foot-h" data-en="Working hours">Работно време</p>
+        <p class="mono" data-en="To be added">Предстои</p>
+      </div>
+      <div>
+        <p class="foot-h" data-en="Address">Адрес</p>
+        <p class="mono" data-en="Pernik, the exact address to be added">Перник, точният адрес предстои</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot-end mono">
     <p data-en="© Lachesar Detailing, Pernik">© Lachesar Detailing, Перник</p>
     <p data-en="The pictures are temporary and generated.">Снимките са временни и генерирани.</p>
-    <a class="arrow" href="../index.html" data-en="All looks">Всички визии</a>
+    <a href="../index.html" data-en="All looks">Всички визии</a>
   </div>
 </footer>
 
 <script src="../shared/site.js" onerror="document.documentElement.classList.remove('js')"></script>
+<script src="look.js"></script>
 </body>
 </html>

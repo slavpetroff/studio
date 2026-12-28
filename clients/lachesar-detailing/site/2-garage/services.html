@@ -8,13 +8,13 @@
   <script>document.documentElement.classList.add('js')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Russo+One&amp;subset=cyrillic,cyrillic-ext,latin&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Raleway:ital,wght@1,500&amp;family=Unbounded:wght@200;700;800&amp;subset=cyrillic,cyrillic-ext,latin&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header class="bar">
-    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Lachesar Detailing</a>
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 17c5-1 8-3 11-6 3-3 7-5 12-5 5 0 9 3 13 9"/><path d="M6 21h28"/></svg><span>Lachesar <b>Detailing</b></span></a>
     <nav class="nav" aria-label="Меню" data-en-label="Menu">
       <ul>
         <li><a href="index.html" data-en="Home">Начало</a></li>
@@ -23,7 +23,7 @@
       </ul>
     </nav>
     <div class="bar__side">
-      <a class="btn btn--line btn--sm bar__cta" href="index.html#contact" data-en="Book a visit">Запази час</a>
+      <a class="btn btn--line bar__cta" href="index.html#contact" data-en="Book a visit">Запази час</a>
       <button class="lang" type="button" data-lang-toggle aria-label="English">EN</button>
       <button class="menu-btn" type="button" data-menu-toggle aria-label="Меню" data-en-label="Menu"><span aria-hidden="true"></span></button>
     </div>
@@ -32,150 +32,166 @@
   <main>
 
     <section class="top">
-      <span class="word" aria-hidden="true" data-en="DETAILING">ДЕТАЙЛИНГ</span>
-      <div class="top__text">
-        <h1 class="top__title caps lined" data-en="Six services, one standard of care.">Шест услуги, една грижа.</h1>
-        <p class="top__lead" data-en="Cleaning, polishing and paint protection. We work by hand, one car at a time.">Почистване, полиране и защита на лака. Работим на ръка, кола по кола.</p>
+      <span class="word" aria-hidden="true" data-en="SERVICES">УСЛУГИ</span>
+      <div class="head">
+        <p class="over" data-en="Detailing studio · Pernik">Детайлинг студио · Перник</p>
+        <h1 data-en="Six services, one standard of care.">Шест услуги, една грижа.</h1>
+        <p data-en="Cleaning, polishing and paint protection. We work by hand, one car at a time.">Почистване, полиране и защита на лака. Работим на ръка, кола по кола.</p>
       </div>
     </section>
 
-    <article class="row" id="s01">
-      <div class="row__photo">
+    <div class="list">
+      <article class="svc reveal" id="s01">
         <img src="../shared/photos/gen/svc-wash.webp" alt="Ръчно измиване на кола" data-en-alt="Washing a car by hand" width="1536" height="1024" loading="lazy">
-      </div>
-      <div class="row__text reveal">
-        <span class="row__num" aria-hidden="true">01</span>
-        <h2 data-en="Exterior wash and decontamination">Външно измиване и деконтаминация</h2>
-        <p class="row__line" data-en="A clean base before any other work.">Чиста основа преди всяка друга работа.</p>
-        <ul class="ticks">
-          <li data-en="Hand wash">Ръчно измиване</li>
-          <li data-en="Wheels and arches">Джанти и арки</li>
-          <li data-en="Removal of tar and iron particles">Премахване на катран и метални частици</li>
-        </ul>
-        <p class="price" data-en="Price: on request">Цена: по запитване</p>
-        <a class="btn" href="index.html#contact" data-en="Book a visit">Запази час</a>
-      </div>
-    </article>
-
-    <article class="row" id="s02">
-      <div class="row__photo">
+        <div class="svc__body">
+          <h2 data-en="Exterior wash and decontamination">Външно измиване и деконтаминация</h2>
+          <p class="svc__line" data-en="A clean base before any other work.">Чиста основа преди всяка друга работа.</p>
+          <ul class="ticks">
+            <li data-en="Hand wash">Ръчно измиване</li>
+            <li data-en="Wheels and arches">Джанти и арки</li>
+            <li data-en="Removal of tar and iron particles">Премахване на катран и метални частици</li>
+          </ul>
+          <p class="price" data-en="Price: on request">Цена: по запитване</p>
+          <a class="btn" href="index.html#contact" aria-label="Запази час: Външно измиване и деконтаминация" data-en-label="Book a visit: Exterior wash and decontamination" data-en="Book a visit">Запази час</a>
+        </div>
+      </article>
+      <article class="svc reveal" id="s02">
         <img src="../shared/photos/gen/svc-interior.webp" alt="Почистване на салона на кола" data-en-alt="Cleaning the cabin of a car" width="1536" height="1024" loading="lazy">
-      </div>
-      <div class="row__text reveal">
-        <span class="row__num" aria-hidden="true">02</span>
-        <h2 data-en="Interior detailing">Вътрешно почистване</h2>
-        <p class="row__line" data-en="The cabin, cleaned down to the seams.">Салонът, почистен до шевовете.</p>
-        <ul class="ticks">
-          <li data-en="Vacuum">Прахосмукачка</li>
-          <li data-en="Seats and upholstery">Седалки и тапицерия</li>
-          <li data-en="Plastics and glass">Пластмаси и стъкла</li>
-        </ul>
-        <p class="price" data-en="Price: on request">Цена: по запитване</p>
-        <a class="btn" href="index.html#contact" data-en="Book a visit">Запази час</a>
-      </div>
-    </article>
-
-    <article class="row" id="s03">
-      <div class="row__photo">
+        <div class="svc__body">
+          <h2 data-en="Interior detailing">Вътрешно почистване</h2>
+          <p class="svc__line" data-en="The cabin, cleaned down to the seams.">Салонът, почистен до шевовете.</p>
+          <ul class="ticks">
+            <li data-en="Vacuum">Прахосмукачка</li>
+            <li data-en="Seats and upholstery">Седалки и тапицерия</li>
+            <li data-en="Plastics and glass">Пластмаси и стъкла</li>
+          </ul>
+          <p class="price" data-en="Price: on request">Цена: по запитване</p>
+          <a class="btn" href="index.html#contact" aria-label="Запази час: Вътрешно почистване" data-en-label="Book a visit: Interior detailing" data-en="Book a visit">Запази час</a>
+        </div>
+      </article>
+      <article class="svc reveal" id="s03">
         <img src="../shared/photos/gen/svc-polish.webp" alt="Полиране на лака" data-en-alt="Polishing the paint" width="1536" height="1024" loading="lazy">
-      </div>
-      <div class="row__text reveal">
-        <span class="row__num" aria-hidden="true">03</span>
-        <h2 data-en="Polishing and paint correction">Полиране и корекция на лака</h2>
-        <p class="row__line" data-en="It removes swirls and light scratches.">Маха холограмите и леките драскотини.</p>
-        <ul class="ticks">
-          <li data-en="Paint inspection">Оглед на лака</li>
-          <li data-en="Correction in stages">Корекция на етапи</li>
-          <li data-en="Final polish">Финално полиране</li>
-        </ul>
-        <p class="price" data-en="Price: on request">Цена: по запитване</p>
-        <a class="btn" href="index.html#contact" data-en="Book a visit">Запази час</a>
-      </div>
-    </article>
-
-    <article class="row" id="s04">
-      <div class="row__photo">
+        <div class="svc__body">
+          <h2 data-en="Polishing and paint correction">Полиране и корекция на лака</h2>
+          <p class="svc__line" data-en="It removes swirls and light scratches.">Маха холограмите и леките драскотини.</p>
+          <ul class="ticks">
+            <li data-en="Paint inspection">Оглед на лака</li>
+            <li data-en="Correction in stages">Корекция на етапи</li>
+            <li data-en="Final polish">Финално полиране</li>
+          </ul>
+          <p class="price" data-en="Price: on request">Цена: по запитване</p>
+          <a class="btn" href="index.html#contact" aria-label="Запази час: Полиране и корекция на лака" data-en-label="Book a visit: Polishing and paint correction" data-en="Book a visit">Запази час</a>
+        </div>
+      </article>
+      <article class="svc reveal" id="s04">
         <img src="../shared/photos/gen/svc-ceramic.webp" alt="Нанасяне на керамично покритие" data-en-alt="Applying a ceramic coating" width="1536" height="1024" loading="lazy">
-      </div>
-      <div class="row__text reveal">
-        <span class="row__num" aria-hidden="true">04</span>
-        <h2 data-en="Ceramic coating">Керамично покритие</h2>
-        <p class="row__line" data-en="Long protection and deep gloss.">Дълга защита и дълбок блясък.</p>
-        <ul class="ticks">
-          <li data-en="Paint preparation">Подготовка на лака</li>
-          <li data-en="Application of the coating">Нанасяне на покритието</li>
-          <li data-en="Care advice">Съвети за поддръжка</li>
-        </ul>
-        <p class="price" data-en="Price: on request">Цена: по запитване</p>
-        <a class="btn" href="index.html#contact" data-en="Book a visit">Запази час</a>
-      </div>
-    </article>
-
-    <article class="row" id="s05">
-      <div class="row__photo">
+        <div class="svc__body">
+          <h2 data-en="Ceramic coating">Керамично покритие</h2>
+          <p class="svc__line" data-en="Long protection and deep gloss.">Дълга защита и дълбок блясък.</p>
+          <ul class="ticks">
+            <li data-en="Paint preparation">Подготовка на лака</li>
+            <li data-en="Application of the coating">Нанасяне на покритието</li>
+            <li data-en="Care advice">Съвети за поддръжка</li>
+          </ul>
+          <p class="price" data-en="Price: on request">Цена: по запитване</p>
+          <a class="btn" href="index.html#contact" aria-label="Запази час: Керамично покритие" data-en-label="Book a visit: Ceramic coating" data-en="Book a visit">Запази час</a>
+        </div>
+      </article>
+      <article class="svc reveal" id="s05">
         <img src="../shared/photos/gen/svc-ppf.webp" alt="Поставяне на защитно фолио" data-en-alt="Fitting paint protection film" width="1536" height="1024" loading="lazy">
-      </div>
-      <div class="row__text reveal">
-        <span class="row__num" aria-hidden="true">05</span>
-        <h2 data-en="Paint protection film (PPF)">Защитно фолио (PPF)</h2>
-        <p class="row__line" data-en="Clear film where the stones hit.">Прозрачно фолио там, където удрят камъчета.</p>
-        <ul class="ticks">
-          <li data-en="Front bumper and bonnet">Предна броня и капак</li>
-          <li data-en="Sills and mirrors">Прагове и огледала</li>
-          <li data-en="The whole car on request">По желание цяла кола</li>
-        </ul>
-        <p class="price" data-en="Price: on request">Цена: по запитване</p>
-        <a class="btn" href="index.html#contact" data-en="Book a visit">Запази час</a>
-      </div>
-    </article>
-
-    <article class="row" id="s06">
-      <div class="row__photo">
+        <div class="svc__body">
+          <h2 data-en="Paint protection film (PPF)">Защитно фолио (PPF)</h2>
+          <p class="svc__line" data-en="Clear film where the stones hit.">Прозрачно фолио там, където удрят камъчета.</p>
+          <ul class="ticks">
+            <li data-en="Front bumper and bonnet">Предна броня и капак</li>
+            <li data-en="Sills and mirrors">Прагове и огледала</li>
+            <li data-en="The whole car on request">По желание цяла кола</li>
+          </ul>
+          <p class="price" data-en="Price: on request">Цена: по запитване</p>
+          <a class="btn" href="index.html#contact" aria-label="Запази час: Защитно фолио (PPF)" data-en-label="Book a visit: Paint protection film (PPF)" data-en="Book a visit">Запази час</a>
+        </div>
+      </article>
+      <article class="svc reveal" id="s06">
         <img src="../shared/photos/gen/svc-tint.webp" alt="Затъмняване на стъкла" data-en-alt="Tinting the windows" width="1536" height="1024" loading="lazy">
-      </div>
-      <div class="row__text reveal">
-        <span class="row__num" aria-hidden="true">06</span>
-        <h2 data-en="Window tinting">Затъмняване на стъкла</h2>
-        <p class="row__line" data-en="Less heat and more privacy in the car.">По-малко жега и повече спокойствие в колата.</p>
-        <ul class="ticks">
-          <li data-en="Choice of film">Избор на фолио</li>
-          <li data-en="Clean fitting">Чист монтаж</li>
-          <li data-en="Advice for the first days">Обяснение за първите дни</li>
-        </ul>
-        <p class="price" data-en="Price: on request">Цена: по запитване</p>
-        <a class="btn" href="index.html#contact" data-en="Book a visit">Запази час</a>
-      </div>
-    </article>
+        <div class="svc__body">
+          <h2 data-en="Window tinting">Затъмняване на стъкла</h2>
+          <p class="svc__line" data-en="Less heat and more privacy in the car.">По-малко жега и повече спокойствие в колата.</p>
+          <ul class="ticks">
+            <li data-en="Choice of film">Избор на фолио</li>
+            <li data-en="Clean fitting">Чист монтаж</li>
+            <li data-en="Advice for the first days">Обяснение за първите дни</li>
+          </ul>
+          <p class="price" data-en="Price: on request">Цена: по запитване</p>
+          <a class="btn" href="index.html#contact" aria-label="Запази час: Затъмняване на стъкла" data-en-label="Book a visit: Window tinting" data-en="Book a visit">Запази час</a>
+        </div>
+      </article>
+    </div>
 
-    <section class="next">
-      <div class="reveal">
-        <h2 class="h2 caps lined" data-en="Book an inspection.">Запази час за оглед.</h2>
-        <p data-en="Leave your name and phone. We will call you to set a day.">Остави име и телефон. Ще ти се обадим, за да уговорим ден.</p>
+    <section class="result">
+      <div class="head reveal">
+        <p class="over" data-en="See the result">Виж резултата</p>
+        <h2 data-en="Your car can look like this.">Колата ти може да изглежда така.</h2>
+        <p class="sample" data-en="Sample content">Примерно съдържание</p>
       </div>
-      <a class="btn btn--big" href="index.html#contact" data-en="Book a visit">Запази час</a>
+      <div class="ba">
+        <img src="img/wide.webp" alt="Колата след работа" data-en-alt="The car after the work" width="1536" height="1024" loading="lazy">
+        <div class="ba__before">
+          <img src="img/wide.webp" alt="Същата кола преди работа" data-en-alt="The same car before the work" width="1536" height="1024" loading="lazy">
+        </div>
+        <span class="ba__tag ba__tag--a" data-en="Before">Преди</span>
+        <span class="ba__tag ba__tag--b" data-en="After">След</span>
+        <div class="ba__handle" aria-hidden="true"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 7.5 5 12l4.5 4.5M14.5 7.5 19 12l-4.5 4.5"/></svg></span></div>
+        <input class="ba__range" type="range" min="0" max="100" value="50" step="1" aria-label="Преди и след" data-en-label="Before and after">
+      </div>
     </section>
 
   </main>
 
   <footer class="foot">
-    <div class="foot__top">
-      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Lachesar Detailing</a>
-      <nav class="nav" aria-label="Долно меню" data-en-label="Footer menu">
+    <div class="foot__grid">
+      <div class="foot__call">
+        <div class="head">
+          <h2 data-en="Ready for us to care for your car?">Готов ли си да се погрижим за колата ти?</h2>
+          <a class="btn" href="index.html#contact" data-en="Book a visit">Запази час</a>
+        </div>
+        <div class="chat">
+          <svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M25 6a14 14 0 0 1 12.2 20.9L39 34l-7.2-1.7A14 14 0 1 1 25 6Z"/><path d="M11.5 26.5A11 11 0 0 0 6.8 36L5 41l5.6-1.4A11 11 0 0 0 24 38"/><path d="M19 16h12M19 21h12M19 26h7"/></svg>
+          <p><span data-en="Leave your phone. We will call you.">Остави телефон. Ще ти се обадим.</span><b data-en="Phone: to be added">Телефон: предстои</b></p>
+        </div>
+      </div>
+      <nav class="foot__links" aria-label="Долно меню" data-en-label="Footer menu">
         <ul>
           <li><a href="index.html" data-en="Home">Начало</a></li>
+          <li><a href="services.html#s01" data-en="Exterior wash and decontamination">Външно измиване и деконтаминация</a></li>
+          <li><a href="services.html#s02" data-en="Interior detailing">Вътрешно почистване</a></li>
+          <li><a href="services.html#s03" data-en="Polishing and paint correction">Полиране и корекция на лака</a></li>
+          <li><a href="services.html#s04" data-en="Ceramic coating">Керамично покритие</a></li>
+          <li><a href="services.html#s05" data-en="Paint protection film (PPF)">Защитно фолио (PPF)</a></li>
+          <li><a href="services.html#s06" data-en="Window tinting">Затъмняване на стъкла</a></li>
           <li><a href="services.html" data-en="Services">Услуги</a></li>
           <li><a href="index.html#contact" data-en="Contact">Контакт</a></li>
         </ul>
       </nav>
-      <a class="btn" href="index.html#contact" data-en="Book a visit">Запази час</a>
+      <div class="foot__contact">
+        <h2 data-en="Contact">Контакт</h2>
+        <p class="foot__addr"><span data-en="Address: Pernik,">Адрес: Перник,</span><span data-en="the exact address to be added">точният адрес предстои</span><span data-en="Working hours: to be added">Работно време: предстои</span></p>
+        <ul class="social">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg><span data-en="Instagram: to be added">Instagram: предстои</span></li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2h14a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3h-3.6v-7.4h2.5l.4-3h-2.9V9.7c0-.9.3-1.5 1.5-1.5h1.5V5.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H10v3h2.5V22H5a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3Z"/></svg><span data-en="Facebook: to be added">Facebook: предстои</span></li>
+        </ul>
+      </div>
     </div>
     <div class="foot__base">
-      <p data-en="© Lachesar Detailing, Pernik">© Lachesar Detailing, Перник</p>
-      <p data-en="The pictures are temporary and generated.">Снимките са временни и генерирани.</p>
-      <a href="../index.html" data-en="All looks">Всички визии</a>
+      <a class="brand" href="index.html"><svg viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 17c5-1 8-3 11-6 3-3 7-5 12-5 5 0 9 3 13 9"/><path d="M6 21h28"/></svg><span>Lachesar <b>Detailing</b></span></a>
+      <p class="foot__small">
+        <span data-en="© Lachesar Detailing, Pernik">© Lachesar Detailing, Перник</span>
+        <span data-en="The pictures are temporary and generated.">Снимките са временни и генерирани.</span>
+        <a href="../index.html" data-en="All looks">Всички визии</a>
+      </p>
     </div>
   </footer>
 
   <script src="../shared/site.js"></script>
+  <script src="look.js"></script>
 </body>
 </html>

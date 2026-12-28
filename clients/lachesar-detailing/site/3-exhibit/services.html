@@ -8,171 +8,256 @@
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@300;400&display=swap&subset=cyrillic,latin" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@300;400&display=swap&subset=cyrillic,latin" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="mark" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="3.2"/><circle class="dot" cx="12" cy="12" r="2.7"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 20v-7h2.4M13 13v-2.4c0-1.3.8-2.1 2.1-2.1h.9M10.2 13H13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 4h3l1.5 4-2 1.5a11 11 0 0 0 5.5 5.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4.5 6.2A2 2 0 0 1 6.5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s6.5-5.8 6.5-10.5a6.5 6.5 0 0 0-13 0C5.5 15.2 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10.5" r="2.3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
 <header class="bar">
-  <a class="brand" href="index.html" aria-label="Lachesar Detailing"><span class="mark" aria-hidden="true"></span>LACHESAR</a>
+  <a class="brand" href="index.html" aria-label="Lachesar Detailing"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>LACHESAR</a>
   <p class="bar-phone mono" data-en="Phone: to be added">Телефон: предстои</p>
   <nav class="nav" id="menu" aria-label="Меню" data-en-label="Menu">
     <ul>
       <li><a href="index.html" data-en="Home">Начало</a></li>
       <li><a href="services.html" aria-current="page" data-en="Services">Услуги</a></li>
-      <li><a href="index.html#contact" data-en="Contact">Контакт</a></li>
+      <li><a href="#contact" data-en="Contact">Контакт</a></li>
     </ul>
   </nav>
-  <a class="pill pill-black" href="index.html#contact" data-en="Book a visit">Запази час</a>
   <button class="lang" type="button" data-lang-toggle>EN</button>
+  <a class="pill-black" href="#contact" data-en="Book a visit">Запази час</a>
   <button class="menu-btn" type="button" data-menu-toggle aria-controls="menu" aria-label="Меню" data-en-label="Menu"><span></span><span></span></button>
 </header>
 
 <main>
 
   <section class="page-top">
-    <div class="page-top-labels mono">
-      <p data-en="Detailing studio · Pernik">Детайлинг студио · Перник</p>
-      <p data-en="Price: on request">Цена: по запитване</p>
+    <div class="ruler" aria-hidden="true"></div>
+    <div class="page-top-grid">
+      <p class="label mono"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span data-en="Services">Услуги</span></p>
+      <h1 data-en='<span class="g">Six services,</span><br>one standard of care.'><span class="g">Шест услуги,</span><br>една грижа.</h1>
+      <div class="page-top-text mono">
+        <p data-en="Cleaning, polishing and paint protection. We work by hand, one car at a time.">Почистване, полиране и защита на лака. Работим на ръка, кола по кола.</p>
+        <p data-en="Price: on request">Цена: по запитване</p>
+      </div>
     </div>
-    <h1 data-en='<span class="g">Six services,</span> one standard of care.'><span class="g">Шест услуги,</span> една грижа.</h1>
   </section>
 
-  <div class="ruler on-pale" aria-hidden="true"></div>
-
-  <div class="svc-list-page">
+  <div class="svc-list">
 
     <article class="svc reveal" id="s01">
-      <p class="svc-num" aria-hidden="true">01</p>
+      <div class="shot">
+        <img src="../shared/photos/gen/svc-wash.webp" width="1536" height="1024" alt="Ръчно измиване с пяна" data-en-alt="A hand wash with foam">
+        <a class="shot-go" href="#contact" aria-label="Запази час: Външно измиване и деконтаминация" data-en-label="Book a visit: Exterior wash and decontamination"><span class="diag"></span></a>
+      </div>
       <div class="svc-body">
+        <div class="svc-top">
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <span class="num" aria-hidden="true">01</span>
+        </div>
         <h2 data-en="Exterior wash and decontamination">Външно измиване и деконтаминация</h2>
         <p class="svc-line" data-en="A clean base before any other work.">Чиста основа преди всяка друга работа.</p>
-        <ul class="svc-incl">
+        <ul class="svc-incl mono">
           <li data-en="Hand wash">Ръчно измиване</li>
           <li data-en="Wheels and arches">Джанти и арки</li>
           <li data-en="Removal of tar and iron particles">Премахване на катран и метални частици</li>
         </ul>
-        <p class="svc-price mono" data-en="Price: on request">Цена: по запитване</p>
-        <a class="pill pill-blue arrow" href="index.html#contact" data-en="Book a visit">Запази час</a>
+        <a class="go go-pale" href="#contact" data-en="Book a visit">Запази час</a>
       </div>
-      <figure class="svc-photo">
-        <img src="../shared/photos/gen/svc-wash.webp" width="1536" height="1024" loading="lazy" alt="Външно измиване и деконтаминация" data-en-alt="Exterior wash and decontamination">
-      </figure>
     </article>
 
     <article class="svc reveal" id="s02">
-      <p class="svc-num" aria-hidden="true">02</p>
+      <div class="shot">
+        <img src="../shared/photos/gen/svc-interior.webp" width="1536" height="1024" loading="lazy" alt="Седалка, почистена с кърпа" data-en-alt="A seat wiped with a cloth">
+        <a class="shot-go" href="#contact" aria-label="Запази час: Вътрешно почистване" data-en-label="Book a visit: Interior detailing"><span class="diag"></span></a>
+      </div>
       <div class="svc-body">
+        <div class="svc-top">
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <span class="num" aria-hidden="true">02</span>
+        </div>
         <h2 data-en="Interior detailing">Вътрешно почистване</h2>
         <p class="svc-line" data-en="The cabin, cleaned down to the seams.">Салонът, почистен до шевовете.</p>
-        <ul class="svc-incl">
+        <ul class="svc-incl mono">
           <li data-en="Vacuum">Прахосмукачка</li>
           <li data-en="Seats and upholstery">Седалки и тапицерия</li>
           <li data-en="Plastics and glass">Пластмаси и стъкла</li>
         </ul>
-        <p class="svc-price mono" data-en="Price: on request">Цена: по запитване</p>
-        <a class="pill pill-blue arrow" href="index.html#contact" data-en="Book a visit">Запази час</a>
+        <a class="go go-pale" href="#contact" data-en="Book a visit">Запази час</a>
       </div>
-      <figure class="svc-photo">
-        <img src="../shared/photos/gen/svc-interior.webp" width="1536" height="1024" loading="lazy" alt="Вътрешно почистване" data-en-alt="Interior detailing">
-      </figure>
     </article>
 
     <article class="svc reveal" id="s03">
-      <p class="svc-num" aria-hidden="true">03</p>
+      <div class="shot">
+        <img src="../shared/photos/gen/svc-polish.webp" width="1536" height="1024" loading="lazy" alt="Полираща машина върху преден капак" data-en-alt="A polisher on a bonnet">
+        <a class="shot-go" href="#contact" aria-label="Запази час: Полиране и корекция на лака" data-en-label="Book a visit: Polishing and paint correction"><span class="diag"></span></a>
+      </div>
       <div class="svc-body">
+        <div class="svc-top">
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <span class="num" aria-hidden="true">03</span>
+        </div>
         <h2 data-en="Polishing and paint correction">Полиране и корекция на лака</h2>
         <p class="svc-line" data-en="It removes swirls and light scratches.">Маха холограмите и леките драскотини.</p>
-        <ul class="svc-incl">
+        <ul class="svc-incl mono">
           <li data-en="Paint inspection">Оглед на лака</li>
           <li data-en="Correction in stages">Корекция на етапи</li>
           <li data-en="Final polish">Финално полиране</li>
         </ul>
-        <p class="svc-price mono" data-en="Price: on request">Цена: по запитване</p>
-        <a class="pill pill-blue arrow" href="index.html#contact" data-en="Book a visit">Запази час</a>
+        <a class="go go-pale" href="#contact" data-en="Book a visit">Запази час</a>
       </div>
-      <figure class="svc-photo">
-        <img src="../shared/photos/gen/svc-polish.webp" width="1536" height="1024" loading="lazy" alt="Полиране и корекция на лака" data-en-alt="Polishing and paint correction">
-      </figure>
     </article>
 
     <article class="svc reveal" id="s04">
-      <p class="svc-num" aria-hidden="true">04</p>
+      <div class="shot">
+        <img src="../shared/photos/gen/svc-ceramic.webp" width="1536" height="1024" loading="lazy" alt="Водни капки върху покрит преден капак" data-en-alt="Water beads on a coated bonnet">
+        <a class="shot-go" href="#contact" aria-label="Запази час: Керамично покритие" data-en-label="Book a visit: Ceramic coating"><span class="diag"></span></a>
+      </div>
       <div class="svc-body">
+        <div class="svc-top">
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <span class="num" aria-hidden="true">04</span>
+        </div>
         <h2 data-en="Ceramic coating">Керамично покритие</h2>
         <p class="svc-line" data-en="Long protection and deep gloss.">Дълга защита и дълбок блясък.</p>
-        <ul class="svc-incl">
+        <ul class="svc-incl mono">
           <li data-en="Paint preparation">Подготовка на лака</li>
           <li data-en="Application of the coating">Нанасяне на покритието</li>
           <li data-en="Care advice">Съвети за поддръжка</li>
         </ul>
-        <p class="svc-price mono" data-en="Price: on request">Цена: по запитване</p>
-        <a class="pill pill-blue arrow" href="index.html#contact" data-en="Book a visit">Запази час</a>
+        <a class="go go-pale" href="#contact" data-en="Book a visit">Запази час</a>
       </div>
-      <figure class="svc-photo">
-        <img src="../shared/photos/gen/svc-ceramic.webp" width="1536" height="1024" loading="lazy" alt="Керамично покритие" data-en-alt="Ceramic coating">
-      </figure>
     </article>
 
     <article class="svc reveal" id="s05">
-      <p class="svc-num" aria-hidden="true">05</p>
+      <div class="shot">
+        <img src="../shared/photos/gen/svc-ppf.webp" width="1536" height="1024" loading="lazy" alt="Прозрачно фолио върху калник" data-en-alt="Clear film laid on a wing">
+        <a class="shot-go" href="#contact" aria-label="Запази час: Защитно фолио (PPF)" data-en-label="Book a visit: Paint protection film (PPF)"><span class="diag"></span></a>
+      </div>
       <div class="svc-body">
+        <div class="svc-top">
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <span class="num" aria-hidden="true">05</span>
+        </div>
         <h2 data-en="Paint protection film (PPF)">Защитно фолио (PPF)</h2>
         <p class="svc-line" data-en="Clear film where the stones hit.">Прозрачно фолио там, където удрят камъчета.</p>
-        <ul class="svc-incl">
+        <ul class="svc-incl mono">
           <li data-en="Front bumper and bonnet">Предна броня и капак</li>
           <li data-en="Sills and mirrors">Прагове и огледала</li>
           <li data-en="The whole car on request">По желание цяла кола</li>
         </ul>
-        <p class="svc-price mono" data-en="Price: on request">Цена: по запитване</p>
-        <a class="pill pill-blue arrow" href="index.html#contact" data-en="Book a visit">Запази час</a>
+        <a class="go go-pale" href="#contact" data-en="Book a visit">Запази час</a>
       </div>
-      <figure class="svc-photo">
-        <img src="../shared/photos/gen/svc-ppf.webp" width="1536" height="1024" loading="lazy" alt="Защитно фолио (PPF)" data-en-alt="Paint protection film (PPF)">
-      </figure>
     </article>
 
     <article class="svc reveal" id="s06">
-      <p class="svc-num" aria-hidden="true">06</p>
+      <div class="shot">
+        <img src="../shared/photos/gen/svc-tint.webp" width="1536" height="1024" loading="lazy" alt="Фолио за затъмняване върху стъкло" data-en-alt="Tint film fitted on a window">
+        <a class="shot-go" href="#contact" aria-label="Запази час: Затъмняване на стъкла" data-en-label="Book a visit: Window tinting"><span class="diag"></span></a>
+      </div>
       <div class="svc-body">
+        <div class="svc-top">
+          <p class="tag mono" data-en="Price: on request">Цена: по запитване</p>
+          <span class="num" aria-hidden="true">06</span>
+        </div>
         <h2 data-en="Window tinting">Затъмняване на стъкла</h2>
         <p class="svc-line" data-en="Less heat and more privacy in the car.">По-малко жега и повече спокойствие в колата.</p>
-        <ul class="svc-incl">
+        <ul class="svc-incl mono">
           <li data-en="Choice of film">Избор на фолио</li>
           <li data-en="Clean fitting">Чист монтаж</li>
           <li data-en="Advice for the first days">Обяснение за първите дни</li>
         </ul>
-        <p class="svc-price mono" data-en="Price: on request">Цена: по запитване</p>
-        <a class="pill pill-blue arrow" href="index.html#contact" data-en="Book a visit">Запази час</a>
+        <a class="go go-pale" href="#contact" data-en="Book a visit">Запази час</a>
       </div>
-      <figure class="svc-photo">
-        <img src="../shared/photos/gen/svc-tint.webp" width="1536" height="1024" loading="lazy" alt="Затъмняване на стъкла" data-en-alt="Window tinting">
-      </figure>
     </article>
 
   </div>
 
-  <div class="band-wrap on-white">
-    <section class="band">
-      <div class="band-next reveal">
-        <h2 data-en='<span class="g">Book</span> an inspection.'><span class="g">Запази час</span> за оглед.</h2>
-        <p data-en="Leave your name and phone. We will call you to set a day.">Остави име и телефон. Ще ти се обадим, за да уговорим ден.</p>
-        <a class="pill pill-white arrow" href="index.html#contact" data-en="Book a visit">Запази час</a>
+  <!-- Closing band -->
+  <section class="cta" id="contact">
+    <img class="cta-photo" src="img/wet.webp" width="1536" height="1024" loading="lazy" alt="Мокра синя кола отблизо" data-en-alt="A wet blue car, close up">
+    <p class="cta-word" aria-hidden="true" data-en="BOOK">ЗАПАЗИ</p>
+    <div class="cta-card">
+      <div>
+        <h2 data-en="Leave your phone.<br>We will call you.">Остави телефон.<br>Ще ти се обадим.</h2>
+        <p class="mono" data-en="Your car. Our studio. One visit to inspect.">Твоята кола. Нашето студио. Един час за оглед.</p>
       </div>
-    </section>
-  </div>
+      <form data-demo>
+        <div class="field">
+          <label class="vh" for="f-phone" data-en="Phone">Телефон</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="Телефон" data-en-ph="Phone">
+          <button class="go" type="submit" data-en="Book a visit">Запази час</button>
+        </div>
+        <p class="form-note mono" data-en="This form does not send anything yet. This is a demo.">Формата още не изпраща нищо. Това е демо.</p>
+        <p class="form-note form-said mono" data-demo-note hidden tabindex="-1" role="status" data-en="This form does not send anything yet. This is a demo.">Формата още не изпраща нищо. Това е демо.</p>
+      </form>
+    </div>
+  </section>
 
 </main>
 
 <footer class="foot">
-  <div class="ruler on-pale" aria-hidden="true"></div>
-  <div class="foot-in mono">
+  <div class="ruler" aria-hidden="true"></div>
+  <div class="foot-top">
+    <div>
+      <a class="brand" href="index.html" aria-label="Lachesar Detailing"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>LACHESAR</a>
+      <p class="foot-line mono" data-en="A detailing studio in Pernik. Cleaning, polishing and paint protection.">Детайлинг студио в Перник. Почистване, полиране и защита на лака.</p>
+    </div>
+    <div class="social">
+      <ul aria-hidden="true">
+        <li><svg><use href="#i-facebook"/></svg></li>
+        <li><svg><use href="#i-instagram"/></svg></li>
+        <li><svg><use href="#i-phone"/></svg></li>
+        <li><svg><use href="#i-pin"/></svg></li>
+      </ul>
+      <p class="mono" data-en="Instagram: to be added · Facebook: to be added">Instagram: предстои · Facebook: предстои</p>
+    </div>
+  </div>
+  <div class="foot-table">
+    <div class="foot-cell foot-mark"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg></div>
+    <div class="foot-cell">
+      <div class="foot-contact">
+        <p data-en="Phone: to be added">Телефон: предстои</p>
+        <div class="faces" aria-hidden="true">
+          <img src="../shared/photos/gen/svc-wash.webp" width="1536" height="1024" loading="lazy" alt="">
+          <img src="../shared/photos/gen/svc-interior.webp" width="1536" height="1024" loading="lazy" alt="">
+          <img src="../shared/photos/gen/svc-ceramic.webp" width="1536" height="1024" loading="lazy" alt="">
+        </div>
+      </div>
+      <p class="foot-h" data-en="Menu">Меню</p>
+      <ul class="foot-links mono">
+        <li><a href="index.html" data-en="Home">Начало</a></li>
+        <li><a href="#contact" data-en="Book a visit">Запази час</a></li>
+        <li><a href="services.html" data-en="Services">Услуги</a></li>
+        <li><a href="#contact" data-en="Contact">Контакт</a></li>
+      </ul>
+    </div>
+    <div class="foot-cell foot-info">
+      <div>
+        <p class="foot-h" data-en="Working hours">Работно време</p>
+        <p class="mono" data-en="To be added">Предстои</p>
+      </div>
+      <div>
+        <p class="foot-h" data-en="Address">Адрес</p>
+        <p class="mono" data-en="Pernik, the exact address to be added">Перник, точният адрес предстои</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot-end mono">
     <p data-en="© Lachesar Detailing, Pernik">© Lachesar Detailing, Перник</p>
     <p data-en="The pictures are temporary and generated.">Снимките са временни и генерирани.</p>
-    <a class="arrow" href="../index.html" data-en="All looks">Всички визии</a>
+    <a href="../index.html" data-en="All looks">Всички визии</a>
   </div>
 </footer>
 
 <script src="../shared/site.js" onerror="document.documentElement.classList.remove('js')"></script>
+<script src="look.js"></script>
 </body>
 </html>

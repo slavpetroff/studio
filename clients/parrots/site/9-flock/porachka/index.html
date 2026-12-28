@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поръчка · Вълнисти Вълнения</title>
+<link rel="icon" type="image/png" href="../../shared/photos/gen/favicon.png">
+<meta name="description" content="Данни, доставка и плащане на една страница.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:ital,wght@0,600;0,700;0,800;0,900;1,700&family=Playfair+Display:wght@900&display=swap&subset=cyrillic" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../pages.css">
+</head>
+<body data-r="../">
+
+<a class="skip" href="#main">Към съдържанието</a>
+
+<main id="main" class="in">
+  <section class="pg step pg-plain">
+    <div class="pg-card">
+  <header class="top">
+    <a class="brand" href="../index.html" aria-label="Вълнисти Вълнения, начало">
+      <img class="brand-logo" src="../../shared/photos/logo.png" width="631" height="240" alt="">
+    </a>
+    <nav class="menu" aria-label="Основно меню">
+      <a href="../magazin/" aria-current="page">Магазин</a><a href="../razvadnik/">Развъдник</a><a href="../statii/">Статии</a><a href="../za-nas/">За нас</a><a href="../kontakti/">Контакти</a>
+      <a class="menu-m" href="../kolichka/">Количка</a>
+      <a class="menu-m" href="../vhod/">Профил</a>
+    </nav>
+    <span class="top-end">
+      <a class="cart" href="../kolichka/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Количка<b class="cart-n" hidden></b></a>
+      <a class="me" href="../vhod/" aria-label="Профил"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg></a>
+      <a class="ask" href="../kontakti/">Имаш въпрос?</a>
+    </span>
+  </header>
+
+      <p class="crumbs"><a href="../index.html">Начало</a><i aria-hidden="true">›</i><a href="../kolichka/">Количка</a><i aria-hidden="true">›</i><span>Поръчка</span></p>
+      <h1>Три стъпки <mark>и е твоя.</mark></h1>
+      <form class="order" id="order" data-done="../porachka/gotovo/" novalidate>
+        <div class="order-steps">
+          <fieldset class="ostep">
+            <legend><i>1</i>За кого е</legend>
+            <div class="fields">
+              <label class="field"><span>Име и фамилия <i aria-hidden="true">*</i></span><input type="text" name="ime" autocomplete="name" required></label>
+              <label class="field half"><span>Телефон <i aria-hidden="true">*</i></span><input type="tel" name="telefon" autocomplete="tel" required></label>
+              <label class="field half"><span>E-mail <i aria-hidden="true">*</i></span><input type="email" name="imeyl" autocomplete="email" required></label>
+            </div>
+            <p class="hint">След поръчката ти звъним на този телефон, за да я потвърдим.</p>
+          </fieldset>
+          <fieldset class="ostep">
+            <legend><i>2</i>Къде да пристигне</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="dostavka" value="ofis" checked><span><b>Офис на Pigeon Express</b>Тук можеш да прегледаш пратката, преди да платиш.</span></label>
+              <label class="opt"><input type="radio" name="dostavka" value="avtomat"><span><b>Автомат на Pigeon Express</b>Взимаш я, когато ти е удобно.</span></label>
+              <label class="opt"><input type="radio" name="dostavka" value="adres"><span><b>До твоя адрес</b>С куриер на Pigeon Express.</span></label>
+              <label class="opt"><input type="radio" name="dostavka" value="boxnow"><span><b>Автомат на BOX NOW</b>Само с карта онлайн. Пратки до 20 кг. Безплатно до 31 януари 2027 г.</span></label>
+            </div>
+            <div class="fields">
+              <label class="field half"><span>Населено място <i aria-hidden="true">*</i></span><input type="text" name="grad" autocomplete="address-level2" required></label>
+              <label class="field half"><span>Офис, автомат или адрес <i aria-hidden="true">*</i></span><input type="text" name="adres" autocomplete="street-address" required></label>
+            </div>
+            <p class="hint">Потвърдените поръчки предаваме на куриера до 2 работни дни. Птиците не пътуват с куриер.</p>
+          </fieldset>
+          <fieldset class="ostep">
+            <legend><i>3</i>Как плащаш</legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="plashtane" value="nalozhen" checked><span><b>Наложен платеж</b>Плащаш на куриера, в офиса или на автомата.</span></label>
+              <label class="opt"><input type="radio" name="plashtane" value="karta"><span><b>С карта онлайн</b>През myPOS. Изпращаме след потвърждение на плащането.</span></label>
+              <label class="opt"><input type="radio" name="plashtane" value="prevod"><span><b>Банков превод</b>Данните за превода идват с потвърждението.</span></label>
+            </div>
+            <label class="field"><span>Бележка към поръчката</span><textarea name="belezhka" rows="3"></textarea></label>
+          </fieldset>
+        </div>
+        <aside class="sum" aria-label="Твоята поръчка">
+          <h2>Твоята поръчка</h2>
+          <ul class="sum-lines" id="sum-lines"></ul>
+          <dl>
+            <div><dt>Продукти</dt><dd id="sum-goods"></dd></div>
+            <div><dt>Доставка</dt><dd id="sum-ship"></dd></div>
+            <div class="sum-total"><dt>Общо</dt><dd id="sum-total"></dd></div>
+          </dl>
+          <label class="tick"><input type="checkbox" name="uslovia" required><span>Приемам <a href="../prava/obshti-usloviya/">общите условия</a> и знам, че имам <a href="../prava/vrashtane/">14 дни право на отказ</a>.</span></label>
+          <button class="btn btn-ink" type="submit">Потвърждавам поръчката <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="sum-note">Данните ползваме само за тази поръчка. Подробностите са в <a href="../prava/poveritelnost/">политиката за поверителност</a>.</p>
+        </aside>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="../index.html" aria-label="Вълнисти Вълнения, начало">
+          <img class="brand-logo" src="../../shared/photos/logo.png" width="631" height="240" alt="">
+        </a>
+        <p>Магазин и развъден център за папагали. С любов към птиците и хората, които ги обичат.</p>
+        <div class="foot-social">
+          <a href="https://www.facebook.com/Babyparrotsvv">Facebook</a>
+          <a href="https://www.instagram.com/baby_parrots_vv">Instagram</a>
+        </div>
+      </div>
+      <nav aria-label="Магазин по птица">
+        <h3>Магазин по птица</h3>
+        <a href="../za/valnist-papagal/">За вълнистия</a><a href="../za/korela/">За корелата</a><a href="../za/pirura-molina/">За пирурата</a><a href="../za/nerazdelka/">За неразделката</a>
+        <a href="../magazin/">Целият магазин</a>
+      </nav>
+      <nav aria-label="Развъдник">
+        <h3>Развъдник</h3>
+        <a href="../razvadnik/">Как растат птиците</a>
+        <a href="../razvadnik/valnist-papagal/">Вълнист папагал</a><a href="../razvadnik/valnist-selekcia/">Вълнист селекция</a><a href="../razvadnik/korela/">Корела</a><a href="../razvadnik/pirura-molina/">Пирура молина</a><a href="../razvadnik/nerazdelka/">Неразделка</a>
+      </nav>
+      <nav aria-label="Твоите права">
+        <h3>Твоите права</h3>
+        <a href="../prava/dostavka/">Доставка</a><a href="../prava/vrashtane/">Връщане и възстановяване на суми</a><a href="../prava/obshti-usloviya/">Общи условия</a><a href="../prava/poveritelnost/">Поверителност</a>
+        <a href="../klub/">Клуб и перца</a>
+      </nav>
+    </div>
+    <div class="foot-low">
+      <p>© „Вълнисти Вълнения“ ЕООД · ЕИК 208978283</p>
+      <span>
+        <a href="../statii/">Статии</a>
+        <a href="../za-nas/">За нас</a>
+        <a href="../kontakti/">Контакти</a>
+        <a href="../prava/">Твоите права</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<a class="fab" href="../kolichka/" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><b class="cart-n"></b><span class="sr">Количка</span></a>
+<p class="toast" role="status" aria-live="polite" hidden></p>
+<script src="../shop.js"></script>
+
+</body>
+</html>

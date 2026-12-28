@@ -1,0 +1,9 @@
+.DS_Store
+.tokensave/
+.codegraph/
+.impeccable/
+.yolo-telemetry.db
+.env
+originals/
+_site/
+*.swp

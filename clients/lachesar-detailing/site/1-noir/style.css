@@ -20,7 +20,7 @@
 
 /* one size drives the page: the 1400 px layout grows with the screen */
 html {
-  font-size: clamp(16px, 1.19vw, 32px);
+  font-size: clamp(16px, 1.19vw, 19px);
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
 }

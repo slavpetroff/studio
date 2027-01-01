@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="AVTOKAR-NN — rent, repair and sale of warehouse machines · Nizhny Novgorod">АВТОКАР-НН — аренда, ремонт и продажа складской техники · Нижний Новгород</title>
+<meta name="description" content="Аренда и ремонт техники для склада в Нижнем Новгороде. Вилочные погрузчики, штабелёры, ричтраки, гидравлические тележки.">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;1,300;1,400;1,500;1,700&family=Sofia+Sans+Extra+Condensed:ital,wght@1,700;1,800&display=swap&subset=cyrillic,latin" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section class="hero">
+ <div class="frame">
+  <div class="shot">
+    <div class="shot-bg"><img src="img/hero-bg.webp" alt="" width="1536" height="1024" fetchpriority="high"></div>
+  <header class="bar">
+    <a class="brand" href="index.html" aria-label="АВТОКАР-НН" data-en-label="AVTOKAR-NN"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M8 2h12l7 12-7 12H8L1 14z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M11 7v11h9M15 7v7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span data-en="AVTOKAR-NN">АВТОКАР-НН</span></a>
+    <nav class="nav" id="menu" aria-label="Меню" data-en-label="Menu">
+      <ul>
+        <li><a href="arenda.html" data-en="Rent">Аренда</a></li>
+        <li><a href="#repair" data-en="Repair">Ремонт</a></li>
+        <li><a href="#sale" data-en="Machines for sale">Продажа техники</a></li>
+        <li><a href="#about" data-en="About">О компании</a></li>
+        <li><a href="#contacts" data-en="Contacts">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="bar-end">
+      <button class="lang" type="button" data-lang-toggle>EN</button>
+      <a class="hex hex-dark" href="tel:+79108910819" data-en="Call">Позвонить</a>
+      <a class="hex bar-cta" href="#contacts" data-en="Send a request">Оставить заявку</a>
+      <button class="menu-btn" type="button" data-menu-toggle aria-controls="menu" aria-label="Меню" data-en-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+    <p class="ghost" aria-hidden="true" data-en="AVTOKAR-NN">АВТОКАР-НН</p>
+    <h1><span class="h1-main" data-en="Warehouse machines">Техника для склада</span> <span class="h1-sub" data-en="Rent and repair · Nizhny Novgorod">Аренда и ремонт · Нижний Новгород</span></h1>
+    <div class="pitch">
+      <p data-en="Forklifts, stackers, reach trucks, pallet trucks">Вилочные погрузчики, штабелёры, ричтраки, гидравлические тележки</p>
+      <a class="hex" href="#contacts" data-en="Send a request">Оставить заявку</a>
+    </div>
+    <img class="machine" src="img/hero-machine.webp" alt="Жёлтый вилочный погрузчик поднимает паллету с коробками" data-en-alt="A yellow forklift lifts a pallet of boxes" width="1420" height="1023">
+  </div>
+  <ul class="strip makes" aria-label="Марки, которые мы ремонтируем" data-en-label="The makes we repair"><li>Toyota</li><li>Komatsu</li><li>Mitsubishi</li><li>Hyster</li><li>Jungheinrich</li><li>Nissan</li><li>Isuzu</li></ul>
+ </div>
+</section>
+
+<section class="sec fleet" id="sale">
+  <div class="wrap">
+    <ul class="tabs reveal" aria-label="Отбор техники" data-en-label="Filter the machines">
+      <li><button class="tab" type="button" data-filter="all" aria-pressed="true" data-en="All machines">Вся техника</button></li><li><button class="tab" type="button" data-filter="hyster" aria-pressed="false" data-en="HYSTER">HYSTER</button></li><li><button class="tab" type="button" data-filter="linde" aria-pressed="false" data-en="LINDE">LINDE</button></li><li><button class="tab" type="button" data-filter="jungheinrich" aria-pressed="false" data-en="JUNGHEINRICH">JUNGHEINRICH</button></li><li><button class="tab" type="button" data-filter="to1m" aria-pressed="false" data-en="Up to 1 million RUB">До 1 млн ₽</button></li><li><button class="tab" type="button" data-filter="from1m" aria-pressed="false" data-en="From 1 million RUB">От 1 млн ₽</button></li>
+      <li><a class="tab tab-arrow" href="#new" aria-label="К новым погрузчикам" data-en-label="To the new forklifts"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></li>
+    </ul>
+    <div class="fleet-grid">
+      <div class="fleet-head reveal">
+        <h2 class="title" data-en="Used machines on sale">Техника <span class="nb">б/у</span> в продаже</h2>
+        <p class="lead" data-en="We find a used forklift to your needs, up to 50% cheaper than new. Warranty up to 6 months.">Подберём погрузчик б/у по вашим пожеланиям с выгодой до 50%. Гарантия до 6 месяцев.</p>
+        <p class="fleet-none" hidden data-en="No machine fits this filter now.">Под этот отбор сейчас машин нет.</p>
+      </div>
+      <article class="unit reveal" data-make="hyster" data-price="0">
+        <div class="unit-pic"><img src="../shared/photos/live/used-hyster-h16ft-2012.webp" alt="HYSTER H1.6FT, фото со двора" data-en-alt="HYSTER H1.6FT, a photo from the yard" width="1600" height="1200" loading="lazy" style="object-position:50% 45%"></div>
+        <div class="unit-body">
+          <h3 class="unit-name" data-en="HYSTER H1.6FT">HYSTER H1.6FT</h3>
+          <dl><div><dt data-en="Year">Год выпуска</dt><dd data-en="2012">2012</dd></div><div><dt data-en="Own weight">Собственная масса</dt><dd data-en="3,070 kg">3 070 кг</dd></div><div><dt data-en="Load">Грузоподъёмность</dt><dd data-en="1,460 kg">1 460 кг</dd></div></dl>
+          <p class="unit-price"><span data-en="Price">Цена</span><b data-en="Price on request">Цена по запросу</b></p>
+        </div>
+      </article>
+      <article class="unit reveal" data-make="hyster" data-price="0">
+        <div class="unit-pic"><img src="../shared/photos/live/used-hyster-h30ft-2013.webp" alt="HYSTER H3.0FT, фото со двора" data-en-alt="HYSTER H3.0FT, a photo from the yard" width="1600" height="2134" loading="lazy" style="object-position:50% 40%"></div>
+        <div class="unit-body">
+          <h3 class="unit-name" data-en="HYSTER H3.0FT">HYSTER H3.0FT</h3>
+          <dl><div><dt data-en="Year">Год выпуска</dt><dd data-en="2013">2013</dd></div><div><dt data-en="Mast">Мачта</dt><dd data-en="6 m">6 м</dd></div><div><dt data-en="Fork positioner">Позиционер вил</dt><dd data-en="yes">есть</dd></div></dl>
+          <p class="unit-price"><span data-en="Price">Цена</span><b data-en="Price on request">Цена по запросу</b></p>
+        </div>
+      </article>
+      <article class="unit reveal" data-make="linde" data-price="1250000">
+        <div class="unit-pic"><img src="../shared/photos/live/used-linde-h20d-2004.webp" alt="LINDE H20D, фото со двора" data-en-alt="LINDE H20D, a photo from the yard" width="1600" height="2134" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="unit-body">
+          <h3 class="unit-name" data-en="LINDE H20D">LINDE H20D</h3>
+          <dl><div><dt data-en="Year">Год выпуска</dt><dd data-en="2004">2004</dd></div><div><dt data-en="Own weight">Собственная масса</dt><dd data-en="3,615 kg">3 615 кг</dd></div><div><dt data-en="Load">Грузоподъёмность</dt><dd data-en="2,000 kg">2 000 кг</dd></div></dl>
+          <p class="unit-price"><span data-en="Price">Цена</span><b data-en="1,250,000 RUB">1 250 000 ₽</b></p>
+        </div>
+      </article>
+      <article class="unit reveal" data-make="hyster" data-price="550000">
+        <div class="unit-pic"><img src="../shared/photos/live/used-hyster-16ft-2011-a.webp" alt="Автопогрузчик HYSTER 1.6FT, фото со двора" data-en-alt="HYSTER 1.6FT forklift, a photo from the yard" width="1600" height="2134" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="unit-body">
+          <h3 class="unit-name" data-en="HYSTER 1.6FT forklift">Автопогрузчик HYSTER 1.6FT</h3>
+          <dl><div><dt data-en="Year">Год выпуска</dt><dd data-en="2011">2011</dd></div><div><dt data-en="Own weight">Собственная масса</dt><dd data-en="on request">по запросу</dd></div><div><dt data-en="Load">Грузоподъёмность</dt><dd data-en="on request">по запросу</dd></div></dl>
+          <p class="unit-price"><span data-en="Price">Цена</span><b data-en="550,000 RUB">550 000 ₽</b></p>
+        </div>
+      </article>
+      <article class="unit reveal" data-make="hyster" data-price="550000">
+        <div class="unit-pic"><img src="../shared/photos/live/used-hyster-h16ft-2011-b.webp" alt="Автопогрузчик HYSTER H1.6FT, фото со двора" data-en-alt="HYSTER H1.6FT forklift, a photo from the yard" width="1600" height="2134" loading="lazy" style="object-position:50% 60%"></div>
+        <div class="unit-body">
+          <h3 class="unit-name" data-en="HYSTER H1.6FT forklift">Автопогрузчик HYSTER H1.6FT</h3>
+          <dl><div><dt data-en="Year">Год выпуска</dt><dd data-en="2011">2011</dd></div><div><dt data-en="Own weight">Собственная масса</dt><dd data-en="on request">по запросу</dd></div><div><dt data-en="Load">Грузоподъёмность</dt><dd data-en="on request">по запросу</dd></div></dl>
+          <p class="unit-price"><span data-en="Price">Цена</span><b data-en="550,000 RUB">550 000 ₽</b></p>
+        </div>
+      </article>
+      <article class="unit reveal" data-make="hyster" data-price="550000">
+        <div class="unit-pic"><img src="../shared/photos/live/used-hyster-h16ft-2011-c.webp" alt="Автопогрузчик HYSTER H1.6FT, фото со двора" data-en-alt="HYSTER H1.6FT forklift, a photo from the yard" width="1600" height="2134" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="unit-body">
+          <h3 class="unit-name" data-en="HYSTER H1.6FT forklift">Автопогрузчик HYSTER H1.6FT</h3>
+          <dl><div><dt data-en="Year">Год выпуска</dt><dd data-en="2011">2011</dd></div><div><dt data-en="Own weight">Собственная масса</dt><dd data-en="3,040 kg">3 040 кг</dd></div><div><dt data-en="Load">Грузоподъёмность</dt><dd data-en="1,550 kg">1 550 кг</dd></div></dl>
+          <p class="unit-price"><span data-en="Price">Цена</span><b data-en="550,000 RUB">550 000 ₽</b></p>
+        </div>
+      </article>
+      <article class="unit reveal" data-make="other" data-price="1950000">
+        <div class="unit-pic"><img src="../shared/photos/live/used-h50t-01.webp" alt="Вилочный погрузчик H50T‑01, фото со двора" data-en-alt="H50T‑01 forklift, a photo from the yard" width="1600" height="2133" loading="lazy" style="object-position:50% 30%"></div>
+        <div class="unit-body">
+          <h3 class="unit-name" data-en="H50T‑01 forklift">Вилочный погрузчик H50T‑01</h3>
+          <dl><div><dt data-en="Year">Год выпуска</dt><dd data-en="2012">2012</dd></div><div><dt data-en="Load">Грузоподъёмность</dt><dd data-en="5 t">5 т</dd></div><div><dt data-en="Lift height">Высота подъёма</dt><dd data-en="4.2 m">4,2 м</dd></div></dl>
+          <p class="unit-price"><span data-en="Price">Цена</span><b data-en="1,950,000 RUB">1 950 000 ₽</b></p>
+        </div>
+      </article>
+      <article class="unit reveal" data-make="jungheinrich" data-price="850000">
+        <div class="unit-pic"><img src="../shared/photos/live/used-jungheinrich-tfg320-2008.webp" alt="JUNGHEINRICH TFG320, фото со двора" data-en-alt="JUNGHEINRICH TFG320, a photo from the yard" width="1600" height="2134" loading="lazy" style="object-position:50% 60%"></div>
+        <div class="unit-body">
+          <h3 class="unit-name" data-en="JUNGHEINRICH TFG320">JUNGHEINRICH TFG320</h3>
+          <dl><div><dt data-en="Year">Год выпуска</dt><dd data-en="2008">2008</dd></div><div><dt data-en="Own weight">Собственная масса</dt><dd data-en="on request">по запросу</dd></div><div><dt data-en="Load">Грузоподъёмность</dt><dd data-en="on request">по запросу</dd></div></dl>
+          <p class="unit-price"><span data-en="Price">Цена</span><b data-en="850,000 RUB">850 000 ₽</b></p>
+        </div>
+      </article>
+      <div class="more reveal" id="new">
+        <h3 data-en="New forklifts">Новые погрузчики</h3>
+        <p data-en="Diesel, electric and gas-petrol. Load 1,500–⁠5,000 kg. Price on request.">Дизельные, электрические, газ-бензиновые. Грузоподъёмность 1 500–⁠5 000 кг. Цена по запросу.</p>
+        <a class="sq" href="#contacts" aria-label="Оставить заявку на новый погрузчик" data-en-label="Send a request for a new forklift"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec band ways" id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2 class="title" data-en="Rent, repair and sale of warehouse machines">Аренда, ремонт и продажа складской техники</h2>
+      <p class="lead" data-en="For more than 10 years we rent out, repair and sell warehouse machines.">Более 10 лет сдаём в аренду, ремонтируем и продаём складскую технику.</p>
+    </div>
+    <div class="ways-grid">
+      <a class="way tall a reveal" href="arenda.html">
+        <img src="img/svc-rent.webp" alt="Погрузчик везёт паллету по двору склада на рассвете" data-en-alt="A forklift carries a pallet across a warehouse yard at sunrise" width="1024" height="1536" loading="lazy">
+        <div class="way-text"><h3 data-en="Forklift rent">Аренда погрузчиков</h3><span class="way-line" data-en="A diesel forklift: load from 1,500 kg, lift height from 3 m.">Дизельный вилочный погрузчик: грузоподъёмность от 1 500 кг, высота подъёма от 3 м.</span></div>
+        <span class="sq sq-white"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      </a>
+      <a class="way tall b reveal" href="#repair">
+        <img src="img/svc-repair.webp" alt="Механик у открытого двигателя погрузчика в мастерской" data-en-alt="A mechanic at the open engine of a forklift in a workshop" width="1024" height="1536" loading="lazy">
+        <div class="way-text"><h3 data-en="Forklift repair">Ремонт погрузчиков</h3><span class="way-line" data-en="Repair of any difficulty on our own equipment. You get a replacement forklift for the time of the repair.">Ремонт любой сложности на собственном оборудовании. На время ремонта выдаём погрузчик на подмену.</span></div>
+        <span class="sq sq-white"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      </a>
+      <a class="way half c reveal" href="#sale">
+        <img src="img/svc-sale.webp" alt="Ряд погрузчиков у стены склада" data-en-alt="A row of forklifts by a warehouse wall" width="1536" height="1024" loading="lazy">
+        <div class="way-text"><h3 data-en="Used machines for sale">Продажа б/у техники</h3><span class="way-line" data-en="We find a used forklift to your needs, up to 50% cheaper than new. Warranty up to 6 months.">Подберём погрузчик б/у по вашим пожеланиям с выгодой до 50%. Гарантия до 6 месяцев.</span></div>
+        <span class="sq sq-white"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      </a>
+      <a class="way half d reveal" href="#parts">
+        <img src="img/svc-parts.webp" alt="Полки с запчастями для погрузчиков" data-en-alt="Shelves with forklift spare parts" width="1536" height="1024" loading="lazy">
+        <div class="way-text"><h3 data-en="Forklift spare parts">Запчасти для погрузчиков</h3><span class="way-line" data-en="In stock and to order: a wide range of spare parts.">В наличии и под заказ: широкий ассортимент запчастей.</span></div>
+        <span class="sq sq-white"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      </a>
+      <a class="way tall e reveal" href="#contacts">
+        <img src="img/svc-tow.webp" alt="Эвакуатор везёт погрузчик на платформе" data-en-alt="A tow truck carries a forklift on its platform" width="1024" height="1536" loading="lazy">
+        <div class="way-text"><h3 data-en="Tow truck">Услуги эвакуатора</h3><span class="way-line" data-en="A tow truck up to 7 tonnes: forklifts, cars and other machines.">Эвакуатор до 7 тонн: погрузчики, автомобили и другая техника.</span></div>
+        <span class="sq sq-white"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec rent" id="rent">
+  <div class="wrap rent-grid">
+    <div class="rent-head reveal">
+      <h2 class="title" data-en="Forklift rent">Аренда вилочных погрузчиков</h2>
+      <p class="lead" data-en="Diesel, petrol, gas and electric forklifts. We find the best machine for you.">Дизельные, бензиновые, газовые и электрические погрузчики. Подберём оптимальный для вас вариант.</p>
+      <a class="slant" href="arenda.html" aria-label="Подробнее об аренде" data-en-label="More about rent"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    </div>
+      <article class="unit reveal">
+        <div class="unit-pic cut"><img src="img/rent-hour.webp" alt="Жёлтый дизельный погрузчик с открытой кабиной" data-en-alt="A yellow diesel forklift with an open guard" width="987" height="913" loading="lazy"></div>
+        <div class="unit-body">
+          <h3 class="unit-name" data-en="Short-term rent">Краткосрочная аренда</h3>
+          <dl><div><dt data-en="Load">Грузоподъёмность</dt><dd data-en="from 1,500 kg">от 1 500 кг</dd></div><div><dt data-en="Lift height">Высота подъёма</dt><dd data-en="from 3 m">от 3 м</dd></div><div><dt data-en="Rent term">Срок аренды</dt><dd data-en="4 hours minimum">минимум 4 часа</dd></div></dl>
+          <p class="unit-price"><span data-en="Rent">Аренда</span><b data-en="2,000 RUB per hour">2 000 руб./час</b></p>
+        </div>
+      </article>
+      <article class="unit reveal">
+        <div class="unit-pic cut"><img src="img/rent-day.webp" alt="Жёлтый дизельный погрузчик с закрытой кабиной" data-en-alt="A yellow diesel forklift with a closed cab" width="986" height="912" loading="lazy"></div>
+        <div class="unit-body">
+          <h3 class="unit-name" data-en="Long-term rent">Долгосрочная аренда</h3>
+          <dl><div><dt data-en="Load">Грузоподъёмность</dt><dd data-en="from 1,500 kg">от 1 500 кг</dd></div><div><dt data-en="Lift height">Высота подъёма</dt><dd data-en="from 3 m">от 3 м</dd></div><div><dt data-en="Rent term">Срок аренды</dt><dd data-en="6 months or more">от 6 месяцев</dd></div></dl>
+          <p class="unit-price"><span data-en="Rent">Аренда</span><b data-en="2,500 RUB per day">2 500 руб./день</b></p>
+        </div>
+      </article>
+  </div>
+</section>
+
+<section class="sec band about" id="about">
+  <div class="wrap">
+    <div class="about-top reveal">
+      <h2 class="title" data-en="About the company">О компании</h2>
+      <div class="about-text">
+        <p data-en="AVTOKAR-NN has sold, rented, repaired and serviced warehouse machines for more than 10 years.">ООО ТД «АВТОКАР-НН» более 10 лет занимается продажей, арендой, ремонтом и сервисом складской техники.</p>
+        <p data-en="Forklifts in stock, new and used. We pick a rental machine to your needs.">Погрузчики в наличии, новые и б/у. Технику в аренду подбираем под ваши требования.</p>
+      </div>
+    </div>
+    <ul class="nums"><li class="reveal"><b data-en="10+">10+</b><span data-en="years of work">лет на рынке</span></li><li class="reveal"><b data-en="300+">300+</b><span data-en="client companies">предприятий-клиентов</span></li><li class="reveal"><b data-en="7">7</b><span data-en="cities in the partner network">городов партнёрской сети</span></li><li class="reveal"><b data-en="up to 7 t">до 7 т</b><span data-en="our own tow truck">свой эвакуатор</span></li></ul>
+    <div class="about-low reveal">
+      <p id="parts" data-en="In stock and to order: parts for Bulgarian, Chinese and Japanese forklifts, batteries, chargers, tyre sets, radiators, oils and filters.">В наличии и под заказ запчасти для болгарских, китайских и японских погрузчиков, аккумуляторные батареи, зарядные устройства, шинокомплекты, радиаторы, масла и фильтры.</p>
+      <p data-en="Partner network: Moscow, Saint Petersburg, Krasnodar, Penza, Yoshkar-Ola, Naberezhnye Chelny, Saransk.">Партнёрская сеть: Москва, Санкт-Петербург, Краснодар, Пенза, Йошкар-Ола, Набережные Челны, Саранск.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec fix" id="repair">
+  <div class="wrap fix-grid">
+    <div class="fix-pic reveal"><img src="img/repair.webp" alt="Механик в перчатках работает с двигателем погрузчика" data-en-alt="A mechanic in gloves works on a forklift engine" width="1024" height="1024" loading="lazy"></div>
+    <div class="fix-body reveal">
+      <h2 class="title title-big" data-en="Forklift repair">Ремонт вилочных погрузчиков</h2>
+      <p class="lead" data-en="Repair of any difficulty on our own equipment. You get a replacement forklift for the time of the repair.">Ремонт любой сложности на собственном оборудовании. На время ремонта выдаём погрузчик на подмену.</p>
+      <ul class="jobs"><li data-en="Mast repair">Ремонт мачты</li><li data-en="Fuel system repair">Ремонт топливной системы</li><li data-en="Hydraulic system repair">Ремонт гидравлической системы</li><li data-en="Engine overhaul">Капитальный ремонт двигателя</li><li data-en="Automatic gearbox overhaul">Капитальный ремонт АКПП</li><li data-en="Steering axle / rear beam repair">Ремонт поворотного моста / задней балки</li><li data-en="Drive axle repair">Ремонт ведущего моста</li><li data-en="Brake system repair">Ремонт тормозной системы</li><li data-en="Electrical repair">Ремонт электрооборудования</li><li data-en="Cylinder / rod repair">Ремонт цилиндров / штоков</li><li data-en="Cylinder head grinding">Шлифовка головки блока цилиндров</li><li data-en="High-pressure fuel pump repair">Ремонт топливного насоса высокого давления</li></ul>
+      <a class="hex hex-big" href="#contacts" data-en="Get a price">Рассчитать стоимость</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec why" id="why">
+  <div class="wrap">
+    <div class="head reveal"><h2 class="title barred" data-en="Why work with us">Преимущества работы с нами</h2></div>
+    <div class="perks five">
+      <article class="perk reveal">
+        <img src="img/why-speed.webp" alt="Руки в перчатках берут запчасть с полки" data-en-alt="Gloved hands take a part from a shelf" width="1024" height="1024" loading="lazy">
+        <div class="perk-body"><h3 data-en="Speed">Оперативность</h3><p data-en="A large stock of parts for any machine. The repair is done in the shortest time.">Большой запас запчастей для любой техники. Ремонт идёт в кратчайшие сроки.</p></div>
+      </article>
+      <article class="perk reveal">
+        <img src="img/why-skill.webp" alt="Погрузчик на подъёмнике в мастерской" data-en-alt="A forklift on a lift in a workshop" width="1024" height="1024" loading="lazy">
+        <div class="perk-body"><h3 data-en="Skill">Профессионализм</h3><p data-en="For more than 10 years we repair, sell and rent out machines.">Более 10 лет ремонтируем, продаём и сдаём технику в аренду.</p></div>
+      </article>
+      <article class="perk reveal">
+        <img src="img/why-price.webp" alt="Ряд жёлтых погрузчиков на складе" data-en-alt="A row of yellow forklifts in a warehouse" width="1024" height="1024" loading="lazy">
+        <div class="perk-body"><h3 data-en="Fair prices">Доступные цены</h3><p data-en="We work for the long term, so the price of every job is fair.">Мы работаем на долгое сотрудничество, поэтому цена любых работ честная.</p></div>
+      </article>
+      <article class="perk reveal">
+        <img src="img/why-swap.webp" alt="Один погрузчик в ремонте, второй выезжает с грузом" data-en-alt="One forklift in repair, another drives off with a load" width="1024" height="1024" loading="lazy">
+        <div class="perk-body"><h3 data-en="A replacement during repair">Подмена на время ремонта</h3><p data-en="We give you our forklift while yours is in service.">Выдаём свой погрузчик на замену, пока ваш в сервисе.</p></div>
+      </article>
+      <article class="perk reveal">
+        <img src="img/why-tow.webp" alt="Эвакуатор грузит погрузчик у ворот склада" data-en-alt="A tow truck loads a forklift at a warehouse gate" width="1024" height="1024" loading="lazy">
+        <div class="perk-body"><h3 data-en="Our own tow service">Своя служба эвакуации</h3><p data-en="A tow truck up to 7 tonnes: we bring and take the machine ourselves.">Эвакуатор до 7 тонн: привезём и увезём технику сами.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec band trust" id="clients">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2 class="title barred" data-en="They trust us">Нам доверяют</h2>
+      <p class="lead" data-en="More than three hundred companies in Russia are our clients.">Среди наших клиентов более трёхсот предприятий России.</p>
+    </div>
+    <ul class="names reveal"><li>ОАО «Горьковский Автомобильный Завод»</li><li>ОАО «Заволжский Моторный Завод»</li><li>ОАО «Павловский Автобусный Завод»</li><li>ОАО «Теплообменник»</li><li>ОАО «Волгатрансгаз»</li><li>ОАО «Этна»</li><li>ОАО «Ялга-Холод»</li><li>ОАО «Авиабор»</li><li>ОАО «Нормаль»</li><li>МУП «Теплоэнерго»</li><li>ОАО «Окский Пищевой Комбинат»</li><li>ОАО «РООМ»</li></ul>
+  </div>
+</section>
+
+<section class="sec ask" id="contacts">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2 class="title barred" data-en="Any questions?">Остались вопросы?</h2>
+      <p class="lead" data-en="Leave your contacts and we call you back soon.">Оставьте контакты, и мы перезвоним в ближайшее время.</p>
+    </div>
+    <div class="ask-grid">
+      <div class="ask-pic reveal"><img src="img/form.webp" alt="Жёлтый вилочный погрузчик в проходе склада" data-en-alt="A yellow forklift in a warehouse aisle" width="1536" height="1024" loading="lazy"></div>
+      <form class="form reveal" data-demo novalidate>
+        <div class="row2">
+          <label><span class="sr" data-en="Your name">Ваше имя</span><input type="text" name="name" autocomplete="name" placeholder="Ваше имя" data-en-ph="Your name"></label>
+          <label><span class="sr" data-en="Your phone">Ваш телефон</span><input type="tel" name="phone" autocomplete="tel" placeholder="Ваш телефон" data-en-ph="Your phone"></label>
+        </div>
+        <label><span class="sr" data-en="Your request">Ваш запрос</span><textarea name="request" rows="4" placeholder="Ваш запрос" data-en-ph="Your request"></textarea></label>
+        <label class="agree"><input type="checkbox" name="agree"><span data-en="I agree to the processing of my personal data.">Я даю согласие на обработку персональных данных.</span></label>
+        <button class="hex hex-big" type="submit" data-en="Send a request">Оставить заявку</button>
+        <p class="note" data-demo-note hidden tabindex="-1" data-en="This page is a sample. The form sends nothing yet. Call: +7 (910) 891-08-19.">Это образец страницы. Форма пока ничего не отправляет. Позвоните: +7 (910) 891-08-19.</p>
+      </form>
+    </div>
+    <ul class="reach reveal">
+      <li><span data-en="Phone">Телефон</span><a href="tel:+79108910819">+7 (910) 891-08-19</a></li>
+      <li><span data-en="Email">Почта</span><a href="mailto:avtokarnn@yandex.ru">avtokarnn@yandex.ru</a></li>
+      <li><span data-en="Address">Адрес</span><b data-en="23a Zavodskoy Park St, Nizhny Novgorod, 603003, Russia">603003, г. Нижний Новгород, ул. Заводской Парк, 23а</b></li>
+      <li><span data-en="Hours">Часы работы</span><b data-en="Mon–Fri, 8:00–⁠16:00 (Moscow time)">Пн–Пт, 8:00–⁠16:00 (МСК)</b></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="index.html" aria-label="АВТОКАР-НН" data-en-label="AVTOKAR-NN"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M8 2h12l7 12-7 12H8L1 14z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M11 7v11h9M15 7v7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span data-en="AVTOKAR-NN">АВТОКАР-НН</span></a>
+    <nav class="foot-nav" aria-label="Меню внизу" data-en-label="Footer menu">
+      <a href="#about" data-en="About">О компании</a>
+      <a href="arenda.html" data-en="Rent">Аренда</a>
+      <a href="#repair" data-en="Repair">Ремонт</a>
+      <a href="#sale" data-en="Machines for sale">Продажа техники</a>
+      <a href="#contacts" data-en="Contacts">Контакты</a>
+    </nav>
+    <div class="foot-reach">
+      <a class="foot-tel" href="tel:+79108910819">+7 (910) 891-08-19</a>
+      <p data-en="23a Zavodskoy Park St, Nizhny Novgorod">г. Нижний Новгород, ул. Заводской Парк, 23а</p>
+    </div>
+  </div>
+  <div class="wrap foot-low">
+    <p data-en="© 2026 AVTOKAR-NN Trading House LLC">© 2026 ООО ТД «АВТОКАР-НН»</p>
+    <p data-en="A sample page. The words come from the live site.">Образец страницы. Тексты взяты с действующего сайта.</p>
+  </div>
+</footer>
+<script type="module" src="../shared/site.js"></script>
+<script type="module" src="look.js"></script>
+</body>
+</html>

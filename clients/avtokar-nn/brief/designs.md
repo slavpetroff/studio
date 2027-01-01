@@ -1,6 +1,6 @@
 # АВТОКАР-НН — the references and the looks
 
-CLASS: SOURCE · Last updated: 2026-12-28
+CLASS: SOURCE · Last updated: 2027-01-01
 
 The owner picked four references. One look is built for each. A look follows its
 reference whole: the same sections, in the same order, with the same layout. Ours are
@@ -122,9 +122,95 @@ Skipped, and why:
 - Social icons in every look: the client has no social page.
 - The second phone and the chat button: the client has one phone and no chat.
 
+## The second round (2027-01-01): looks 5 to 8
+
+The owner sent four more references and asked for a look of each. Where a reference
+does not show a section the site needs, that section is first drawn by the picture
+generator with the reference as its input (`tools/gen_sections.py`, the list in
+`originals/<look>/mocks.json`, the drawings in `originals/<look>/mock-*.png`). A
+drawing is a guide for type, colour, shapes and spacing. The words always come from
+`words.md`; a drawing's own words are never copied.
+
+| # | Look | Link | What was seen |
+|---|---|---|---|
+| 5 | `5-titan` | https://dribbble.com/shots/27941082-Website-for-Heavy-Equipment-Jewel | the first screen only (`refs/e-1.png`); the video there is the studio's own advert, not the site |
+| 6 | `6-tilt` | https://dribbble.com/shots/27205291-Heavy-Equipment-Website-Design | first screen, brand strip, tabs, machine cards, industries, shown at an angle (`refs/f-1.png`) |
+| 7 | `7-forge` | https://dribbble.com/shots/27746235-Jayadozer-Machinery-Heavy-Equipment-Website | first screen, machine cards with prices, about with numbers, services (`refs/g-1.jpg`, small: 1600 wide) |
+| 8 | `8-beacon` | https://dribbble.com/shots/27451081-Towing-Roadside-Service-Website-Design | first screen with a form, about, why us, steps, areas with a map (`refs/h-1.jpg`) |
+
+### Look 5 (`5-titan`): reference 5. The owner likes this one most.
+
+One full photo fills the first screen: a machine at work under a grey sky, dark ground
+below. Over it, two words in huge white condensed capitals (each about a third of the
+screen wide), the first at the upper left, the second lower and to the right, so that
+the machine's arm passes between and over the letters. Thin pale grid lines and small
+crosshair marks cross the photo. Parts: a serif wordmark at the upper left; a white
+square «contact» block in the upper right corner; a small «support» label with a
+cut-out part and a white underline; a white square button at the bottom centre, with
+the orange mark of dots; a dark brown panel at the lower left (condensed capital
+title, small grey line, a cut-out machine, an orange square and a white tag); at the
+lower right a three-line text, a square arrow mark and a small link. Colours: white,
+near-black, dark brown, one orange. Corners are square everywhere.
+Every other section comes from the drawings `mock-a-services`, `mock-b-machines`,
+`mock-c-repair-contact`, in that order.
+
+### Look 6 (`6-tilt`): reference 6
+
+1. First screen: a photo of a machine at sunrise in a white frame; a bar with the
+   wordmark, five links and two hexagon-ended buttons (dark, yellow); the brand name
+   behind in huge outlined letters; over it the headline in dark condensed italic
+   capitals and a thin spaced line; at the left a light two-line text and a yellow
+   hexagon button; the machine overlaps the dark strip below.
+2. Dark strip: five names in white (ours: the makes, as plain words).
+3. Row of outlined tabs, the first one filled yellow, an arrow tab last.
+4. Machine cards: heading at the left in condensed italic capitals; cards with a grey
+   picture field, a name, three spec rows with values at the right, a price row.
+   After the cards: «Explore full fleet» and a yellow square arrow.
+5. Band «across key industries»: heading, a line, tall photo cards with a title over
+   the photo and a white square arrow (ours: the services).
+Missing, from the drawings: rent prices, about and numbers, repair, why us, clients,
+form, footer.
+
+### Look 7 (`7-forge`): reference 7
+
+1. Black top: wordmark, two contact blocks with orange square icons, a menu row, an
+   orange button. First screen on black: an orange rectangle with the machine standing
+   out of it at the left, a smaller photo overlapping its lower right corner, a white
+   condensed capital headline over the rectangle's lower left, a text and an orange
+   button at the right, a small trust mark at the upper left.
+2. Row of names on black (ours: the makes as plain words).
+3. White: small orange square label, a centred condensed capital heading, a line,
+   a grid of six machine cards (grey field, name in brackets, specs, a text, price per
+   day, an orange full-width button), a black bar with a link under the grid.
+4. Light grey: two overlapping photos with a black badge, a heading, text, an orange
+   button with a phone beside it, three numbers.
+5. White: heading at the left, text and two buttons at the right, small grey service
+   cards with an orange square icon.
+Missing, from the drawings: rent prices, repair, why us, clients, form and contacts,
+footer. No star and no social icon (the reference has both).
+
+### Look 8 (`8-beacon`): reference 8. The owner is least sure of this one.
+
+1. Orange gradient line (a short line, the email), white bar (mark, five links, a big
+   orange phone button). First screen: a dusk photo, a small dot label, a two-line
+   white condensed capital headline with one orange word, a text, two buttons, three
+   numbers with thin dividers; a white form card overlaps the photo's lower edge
+   (four fields and an orange button in one row).
+2. About: a rounded photo at the left; a dot label, a heading, a text, four lines with
+   orange shield marks, an orange button.
+3. Why us: five outlined cards in a column at the left (orange square icon, title,
+   two lines); at the right a heading and three overlapping photos.
+4. Steps on light grey: heading, text, button and photo at the left; four numbered
+   steps on a thin vertical line at the right.
+5. Areas: a centred heading, two rows of outlined buttons (the first filled orange),
+   a map (ours: the seven partner cities; a plain drawn map, no satellite picture).
+Missing, from the drawings: services, rent prices, used machines, repair, clients,
+closing band, footer.
+
 ## The pictures
 
 - Real, from the live site: `site/shared/photos/live/used-*.webp` (eight used machines) and `oxlift-cpcd30-*.webp` (the new forklift, eight photos). They are yard photos; they go in the machine cards and the galleries.
 - Generated, temporary: every large picture (a machine on a clean ground, a warehouse, the 3D forklift). A look keeps its own in `site/<look>/img/`; the prompts are in `originals/<look>/prompts.json` (not in git). No brand name, no logo and no face in a generated picture.
 - The cut-out machines of looks 1, 3 and 4 were trimmed to their edges after they were made. A new run of `tools/gen_images.py <look>` writes every picture of that look again from its original and undoes the trim: after a run, trim the cut-outs again and check the `width` and `height` in the pages.
 - Both HYSTER H1.6FT 2011 cards with only a year use photos `-a` and `-b`; the card with the weight and the load uses photo `-c`.
+- Looks 5 to 8: the cut-outs were trimmed too. After a new run of `tools/gen_images.py 5-titan`, run `python3 originals/5-titan/make_layers.py` from the client folder: it makes the two layers that pass over the headline, and the trims. Looks 6 and 7: trim the cut-outs again by hand.
